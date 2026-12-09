@@ -1,30 +1,14 @@
 name: Renovate (manual)
-# Renovate: on-demand runs and rich mod tables on update PRs.
+# Job 1 "renovate" (workflow_dispatch): run Renovate on demand, bypassing
+#   the weekend schedule via `force`. Uses the "renovate-manual/" branch
+#   prefix so its PRs never clash with the Mend-hosted app's PRs.
+#   workflow_dispatch only works once this file is on the default branch.
 #
-# Job 1 "renovate" (workflow_dispatch only):
-#   Runs Renovate on demand, e.g. to check for mod updates right now
-#   instead of waiting for the weekend schedule in renovate.json.
-#   - The Mend-hosted Renovate app keeps running on its own schedule; this
-#     job uses a separate branch prefix ("renovate-manual/") so its PRs
-#     never clash with the app's PRs.
-#   - Repository config (renovate.json) normally takes precedence over
-#     environment config, but `force` values are applied last, which lets
-#     this job bypass the weekend `schedule` for on-demand runs.
-#   - `workflow_dispatch` only works once this file is on the default branch.
-#
-# Job 2 "annotate" (pull_request only):
-#   manifest.json (the CurseForge modpack format) stores only numeric
-#   projectIDs, so Renovate's PR tables can only show IDs. This job
-#   rewrites the PR body in place: it parses the numeric table
-#   (| projectID | update | `oldFileID` -> `newFileID` |), resolves each
-#   mod via api.curse.tools, and replaces the table with a rich one:
-#   | Mod (linked to its CurseForge page) | old version -> new version |.
-#   Idempotent: if the body no longer contains a numeric table (already
-#   rewritten, or no dependency table at all), the job exits without
-#   changes. It also deletes legacy "<!-- renovate-mod-names -->" comments
-#   left by the old two-step approach.
-#   Only reacts to Renovate branches (renovate/... from the Mend-hosted
-#   app and renovate-manual/... from the manual job above).
+# Job 2 "annotate" (pull_request): manifest.json stores only numeric
+#   projectIDs, so Renovate's PR tables can only show IDs. This job runs
+#   buildtools/annotate-renovate-pr.py, which replaces the numeric table
+#   with | Mod (linked to its CurseForge page) | old version -> new version |.
+#   Idempotent, and only reacts to renovate/... and renovate-manual/... PRs.
 
 on:
   workflow_dispatch:
@@ -73,113 +57,16 @@ jobs:
       (startsWith(github.event.pull_request.head.ref, 'renovate/') ||
        startsWith(github.event.pull_request.head.ref, 'renovate-manual/'))
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+      issues: write
     steps:
-      - name: Replace the numeric table with a rich mod table
+      - uses: actions/checkout@v7
+      - name: Annotate PR table
         env:
           GH_TOKEN: ${{ github.token }}
-          REPO: ${{ github.repository }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
         run: |
-          set -euo pipefail
-
-          # 1. Fetch the live PR body (the event payload may be stale).
-          body=$(gh api "repos/$REPO/pulls/$PR_NUMBER" --jq .body)
-
-          # 2. Parse the numeric dependency table rows:
-          #    | 1064321 | major | `8406201` -> `9828820` |
-          #    -> "projectID oldFileID newFileID", original order kept.
-          rows=$(printf '%s\n' "$body" \
-            | sed -nE 's/^[[:space:]]*\|[[:space:]]*([0-9]{2,9})[[:space:]]*\|.*`([0-9]+)`.*`([0-9]+)`.*\|[[:space:]]*$/\1 \2 \3/p' \
-            | awk '!seen[$0]++')
-
-          # 3. Nothing to do if the body has no numeric table (already
-          #    rewritten by a previous run, or no dependency table at all).
-          if [ -z "$rows" ]; then
-            echo "No numeric dependency table in PR body; nothing to do."
-            exit 0
-          fi
-
-          # 4. Extract a human-readable version from a CurseForge filename.
-          #    Filenames are inconsistent (MC version embedded, "!" prefix,
-          #    beta/dev suffixes), so: strip the .jar suffix and "!" prefix,
-          #    remove standalone MC-version tokens (1.12 / 1.12.x / mc1.12.x),
-          #    then take the last version-like token. Fall back to the raw
-          #    filename when nothing version-like is found.
-          extract_version() {
-            local fn=${1%.jar}
-            fn=${fn#!}
-            fn=$(printf '%s' "$fn" | sed -E 's/(^|[^0-9A-Za-z])(mc)?1\.12(\.[0-9]+)?([-_+.]|$)/\1\4/g')
-            local v
-            v=$(printf '%s' "$fn" | grep -oP '(?<![A-Za-z0-9.])\d+(\.\d+)*(-[0-9A-Za-z.]+)*' | tail -n1 || true)
-            if [ -z "$v" ] || printf '%s' "$v" | grep -qE '^1\.12(\.[0-9]+)?$'; then
-              v=$fn
-            fi
-            printf '%s' "$v"
-          }
-
-          # 5. Resolve each row via api.curse.tools and build the rich table.
-          #    One call for name/slug/new version (the new fileID is matched
-          #    inside latestFilesIndexes), one call for the old version (old
-          #    files are not in latestFilesIndexes). Unresolvable rows keep
-          #    their numeric ID; version falls back to old -> new, new only,
-          #    or "-".
-          table='| Mod | Version |
-          |---|---|'
-          while read -r id old new; do
-            [ -n "${id:-}" ] || continue
-            json=$(curl -fsSL --retry 3 "https://api.curse.tools/v1/mods/$id" \
-              -H 'User-Agent: LegacyCraft-renovate/1.0' || echo '{}')
-            name=$(printf '%s' "$json" | jq -r '.data.name // empty')
-            slug=$(printf '%s' "$json" | jq -r '.data.slug // empty')
-            new_file=$(printf '%s' "$json" | jq -r --arg fid "$new" \
-              '[.data.latestFilesIndexes[] | select((.fileId|tostring) == $fid) | .filename] | first // empty')
-            old_file=$(curl -fsSL --retry 3 "https://api.curse.tools/v1/mods/$id/files/$old" \
-              -H 'User-Agent: LegacyCraft-renovate/1.0' 2>/dev/null \
-              | jq -r '.data.fileName // empty' 2>/dev/null || true)
-            if [ -z "$name" ] && [ -z "$new_file" ] && [ -z "$old_file" ]; then
-              table+=$'\n| '"$id"' | - |'
-              continue
-            fi
-            if [ -n "$slug" ]; then
-              label="[$name](https://www.curseforge.com/minecraft/mc-mods/$slug)"
-            else
-              label="$name"
-            fi
-            [ -n "$label" ] || label="$id"
-            new_v=$([ -n "$new_file" ] && extract_version "$new_file" || true)
-            old_v=$([ -n "$old_file" ] && extract_version "$old_file" || true)
-            if [ -n "$old_v" ] && [ -n "$new_v" ]; then
-              ver="$old_v → $new_v"
-            elif [ -n "$new_v" ]; then
-              ver="$new_v"
-            elif [ -n "$old_v" ]; then
-              ver="$old_v"
-            else
-              ver="-"
-            fi
-            table+=$'\n| '"$label"' | '"$ver"' |'
-          done <<< "$rows"
-
-          # 6. Replace the numeric table in the body (from the "| Package |"
-          #    header through the end of the table) with the rich table.
-          new_body=$(printf '%s\n' "$body" | awk -v newtable="$table" '
-            /^\|[[:space:]]*Package[[:space:]]*\|/ && !replaced { print newtable; skip=1; replaced=1; next }
-            skip && /^[[:space:]]*\|/ { next }
-            { skip=0; print }
-          ')
-
-          if [ "$new_body" = "$body" ]; then
-            echo "Body unchanged; nothing to do."
-          else
-            gh api -X PATCH "repos/$REPO/pulls/$PR_NUMBER" -f body="$new_body"
-            echo "Rewrote the dependency table on PR #$PR_NUMBER"
-          fi
-
-          # 7. Delete legacy mod-name comments from the old two-step approach.
-          marker='<!-- renovate-mod-names -->'
-          ids=$(gh api "repos/$REPO/issues/$PR_NUMBER/comments" \
-            --jq "[.[] | select(.body | startswith(\"$marker\")) | .id] | .[]")
-          for cid in $ids; do
-            gh api -X DELETE "repos/$REPO/issues/comments/$cid"
-            echo "Deleted legacy mod-names comment $cid"
-          done
+          uv run --directory ./buildtools python ./annotate-renovate-pr.py \
+            --repo "${{ github.repository }}" \
+            --pr "${{ github.event.pull_request.number }}"
