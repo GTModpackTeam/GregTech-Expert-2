@@ -15,7 +15,7 @@
 - MTLib
 
 ## Update mods
-- AE2FluidCraft-Rework-Unofficial (2.7.9 -> 2.7.10)
+- AE2FluidCraft-Rework-Unofficial (2.7.9 -> 2.7.11)
 - AE2UEL Wireless Universal Terminal (1.2.8 -> 1.2.11)
 - Advanced Backups Patch (1.0.3 -> 1.0.6)
 - Better Questing Unofficial (4.2.7 -> 4.3.2)
