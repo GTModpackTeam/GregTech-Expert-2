@@ -1,0 +1,72 @@
+name: Renovate (manual)
+# Job 1 "renovate" (workflow_dispatch): run Renovate on demand, bypassing
+#   the weekend schedule via `force`. Uses the "renovate-manual/" branch
+#   prefix so its PRs never clash with the Mend-hosted app's PRs.
+#   workflow_dispatch only works once this file is on the default branch.
+#
+# Job 2 "annotate" (pull_request): manifest.json stores only numeric
+#   projectIDs, so Renovate's PR tables can only show IDs. This job runs
+#   buildtools/annotate-renovate-pr.py, which replaces the numeric table
+#   with | Mod (linked to its CurseForge page) | old version -> new version |.
+#   Idempotent, and only reacts to renovate/... and renovate-manual/... PRs.
+
+on:
+  workflow_dispatch:
+  pull_request:
+    types: [opened, synchronize]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: renovate-${{ github.event_name }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  renovate:
+    name: Check for updates now
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    steps:
+      - name: Run Renovate
+        env:
+          RENOVATE_TOKEN: ${{ github.token }}
+          RENOVATE_CONFIG: >-
+            {"force":{"schedule":["at any time"],"branchPrefix":"renovate-manual/"}}
+        run: |
+          # Pin the Renovate major version (https://hub.docker.com/r/renovate/renovate/tags);
+          # the old `slim` tag is frozen at v37, which rejects current config options.
+          docker run --rm \
+            -e LOG_LEVEL=info \
+            -e RENOVATE_TOKEN \
+            -e RENOVATE_PLATFORM=github \
+            -e RENOVATE_AUTODISCOVER=false \
+            -e RENOVATE_CONFIG \
+            renovate/renovate:45 \
+            ${{ github.repository }}
+
+  annotate:
+    name: Rewrite PR table with mod names
+    if: >-
+      github.event_name == 'pull_request' &&
+      (startsWith(github.event.pull_request.head.ref, 'renovate/') ||
+       startsWith(github.event.pull_request.head.ref, 'renovate-manual/'))
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v7
+      - name: Annotate PR table
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          uv run --directory ./buildtools python ./annotate-renovate-pr.py \
+            --repo "${{ github.repository }}" \
+            --pr "${{ github.event.pull_request.number }}"

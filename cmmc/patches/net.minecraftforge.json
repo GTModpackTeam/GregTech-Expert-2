@@ -1,1020 +1,1261 @@
 {
-    "+tweakers": [
-        "net.minecraftforge.fml.common.launcher.FMLTweaker"
-    ],
-    "+jvmArgs": [
-        "-Dfile.encoding=UTF-8"
-    ],
-    "formatVersion": 1,
-    "libraries": [
-        {
-            "downloads": {
-                "artifact": {
-                    "sha1": "c73b5636faf089d9f00e8732a829577de25237ee",
-                    "size": 103871,
-                    "url": "https://libraries.minecraft.net/com/paulscode/codecjorbis/20101023/codecjorbis-20101023.jar"
-                }
-            },
-            "name": "com.paulscode:codecjorbis:20101023"
-        },
-        {
-            "downloads": {
-                "artifact": {
-                    "sha1": "12f031cfe88fef5c1dd36c563c0a3a69bd7261da",
-                    "size": 5618,
-                    "url": "https://libraries.minecraft.net/com/paulscode/codecwav/20101023/codecwav-20101023.jar"
-                }
-            },
-            "name": "com.paulscode:codecwav:20101023"
-        },
-        {
-            "downloads": {
-                "artifact": {
-                    "sha1": "5c5e304366f75f9eaa2e8cca546a1fb6109348b3",
-                    "size": 21679,
-                    "url": "https://libraries.minecraft.net/com/paulscode/libraryjavasound/20101123/libraryjavasound-20101123.jar"
-                }
-            },
-            "name": "com.paulscode:libraryjavasound:20101123"
-        },
-        {
-            "downloads": {
-                "artifact": {
-                    "sha1": "73e80d0794c39665aec3f62eee88ca91676674ef",
-                    "size": 18981,
-                    "url": "https://libraries.minecraft.net/com/paulscode/librarylwjglopenal/20100824/librarylwjglopenal-20100824.jar"
-                }
-            },
-            "name": "com.paulscode:librarylwjglopenal:20100824"
-        },
-        {
-            "downloads": {
-                "artifact": {
-                    "sha1": "419c05fe9be71f792b2d76cfc9b67f1ed0fec7f6",
-                    "size": 65020,
-                    "url": "https://libraries.minecraft.net/com/paulscode/soundsystem/20120107/soundsystem-20120107.jar"
-                }
-            },
-            "name": "com.paulscode:soundsystem:20120107"
-        },
-        {
-            "downloads": {
-                "artifact": {
-                    "sha1": "9834cdf236c22e84b946bba989e2f94ef5897c3c",
-                    "size": 65621,
-                    "url": "https://libraries.minecraft.net/com/mojang/authlib/1.5.25/authlib-1.5.25.jar"
-                }
-            },
-            "name": "com.mojang:authlib:1.5.25"
-        },
-        {
-            "downloads": {
-                "artifact": {
-                    "sha1": "bd0dccebdf3744c75f1ca20063f16e8f7d5e663f",
-                    "size": 7135057,
-                    "url": "https://libraries.minecraft.net/com/mojang/realms/1.10.22/realms-1.10.22.jar"
-                }
-            },
-            "name": "com.mojang:realms:1.10.22"
-        },
-        {
-            "downloads": {
-                "artifact": {
-                    "sha1": "48fd510879dff266c3815947de66e3d4809f8668",
-                    "size": 11055,
-                    "url": "https://libraries.minecraft.net/com/mojang/text2speech/1.10.3/text2speech-1.10.3.jar"
-                }
-            },
-            "name": "com.mojang:text2speech:1.10.3",
-            "rules": [
-                {
-                    "action": "allow"
-                },
-                {
-                    "action": "disallow",
-                    "os": {
-                        "name": "osx-arm64"
-                    }
-                }
-            ]
-        },
-        {
-            "downloads": {
-                "artifact": {
-                    "sha1": "48fd510879dff266c3815947de66e3d4809f8668",
-                    "size": 11055,
-                    "url": "https://libraries.minecraft.net/com/mojang/text2speech/1.10.3/text2speech-1.10.3.jar"
-                },
-                "classifiers": {
-                    "natives-linux": {
-                        "sha1": "ab7896aec3b3dd272b06194357f2d98f832c0cfc",
-                        "size": 7833,
-                        "url": "https://libraries.minecraft.net/com/mojang/text2speech/1.10.3/text2speech-1.10.3-natives-linux.jar"
-                    },
-                    "natives-windows": {
-                        "sha1": "84a4b856389cc4f485275b1f63497a95a857a443",
-                        "size": 81217,
-                        "url": "https://libraries.minecraft.net/com/mojang/text2speech/1.10.3/text2speech-1.10.3-natives-windows.jar"
-                    }
-                }
-            },
-            "extract": {
-                "exclude": [
-                    "META-INF/"
-                ]
-            },
-            "name": "com.mojang:text2speech:1.10.3",
-            "natives": {
-                "linux": "natives-linux",
-                "windows": "natives-windows"
-            },
-            "rules": [
-                {
-                    "action": "allow"
-                },
-                {
-                    "action": "disallow",
-                    "os": {
-                        "name": "osx-arm64"
-                    }
-                }
-            ]
-        },
-        {
-            "downloads": {
-                "artifact": {
-                    "sha1": "f378f889797edd7df8d32272c06ca80a1b6b0f58",
-                    "size": 13164,
-                    "url": "https://libraries.minecraft.net/com/mojang/text2speech/1.11.3/text2speech-1.11.3.jar"
-                }
-            },
-            "name": "com.mojang:text2speech:1.11.3",
-            "rules": [
-                {
-                    "action": "allow",
-                    "os": {
-                        "name": "osx-arm64"
-                    }
-                }
-            ]
-        },
-        {
-            "name": "com.cleanroommc:cleanroom:0.6.11-alpha",
-            "downloads": {
-                "artifact": {
-                    "path": "com/cleanroommc/cleanroom/0.6.11-alpha/cleanroom-0.6.11-alpha.jar",
-                    "url": "https://repo.cleanroommc.com/releases/com/cleanroommc/cleanroom/0.6.11-alpha/cleanroom-0.6.11-alpha-universal.jar",
-                    "sha1": "bf506bbea8a0bbabe38797bd246490248aa89cb5",
-                    "size": 6502291
-                }
-            }
-        },
-        {
-            "name": "com.cleanroommc:lwjglxx:1.1.22",
-            "downloads": {
-                "artifact": {
-                    "path": "com/cleanroommc/lwjglxx/1.1.22/lwjglxx-1.1.22.jar",
-                    "url": "https://repo.cleanroommc.com/releases/com/cleanroommc/lwjglxx/1.1.22/lwjglxx-1.1.22.jar",
-                    "sha1": "fddb2d027c3d3911327c6cb064c54b0b83c0813b",
-                    "size": 530287
-                }
-            }
-        },
-        {
-            "name": "org.ow2.asm:asm:9.10.1",
-            "downloads": {
-                "artifact": {
-                    "path": "org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
-                    "sha1": "ada2141c0cc52ee8f5c48cd5fa4ce0e794f22236",
-                    "size": 126151
-                }
-            }
-        },
-        {
-            "name": "org.ow2.asm:asm-commons:9.10.1",
-            "downloads": {
-                "artifact": {
-                    "path": "org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
-                    "sha1": "4229e4c55fd8e01c23f9fe9884075cc628aacc50",
-                    "size": 74840
-                }
-            }
-        },
-        {
-            "name": "org.ow2.asm:asm-tree:9.10.1",
-            "downloads": {
-                "artifact": {
-                    "path": "org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
-                    "sha1": "e244332a17564c1d1572449399a842de35881be2",
-                    "size": 51958
-                }
-            }
-        },
-        {
-            "name": "org.ow2.asm:asm-util:9.10.1",
-            "downloads": {
-                "artifact": {
-                    "path": "org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
-                    "sha1": "7bb9d450e8d4cbf9f9e04096c44bbfe7fba80b15",
-                    "size": 95628
-                }
-            }
-        },
-        {
-            "name": "org.ow2.asm:asm-analysis:9.10.1",
-            "downloads": {
-                "artifact": {
-                    "path": "org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
-                    "sha1": "8d49f14d51f632cb1d87c88d1ceaf50db0d8af1b",
-                    "size": 35140
-                }
-            }
-        },
-        {
-            "name": "org.ow2.asm:asm-deprecated:7.1",
-            "downloads": {
-                "artifact": {
-                    "path": "org/ow2/asm/asm-deprecated/7.1/asm-deprecated-7.1.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-deprecated/7.1/asm-deprecated-7.1.jar",
-                    "sha1": "004ad3a41a931f2ef0aa8f8dc5d7c82090d744c1",
-                    "size": 9152
-                }
-            }
-        },
-        {
-            "name": "top.outlands:foundation:0.19.11",
-            "downloads": {
-                "artifact": {
-                    "path": "top/outlands/foundation/0.19.11/foundation-0.19.11.jar",
-                    "url": "https://repo.cleanroommc.com/releases/top/outlands/foundation/0.19.11/foundation-0.19.11.jar",
-                    "sha1": "d09a565ce42656fcb975cde37f6df5187513e584",
-                    "size": 55607
-                }
-            }
-        },
-        {
-            "name": "net.lenni0451:Reflect:1.6.4",
-            "downloads": {
-                "artifact": {
-                    "path": "net/lenni0451/Reflect/1.6.4/Reflect-1.6.4.jar",
-                    "url": "https://repo.maven.apache.org/maven2/net/lenni0451/Reflect/1.6.4/Reflect-1.6.4.jar",
-                    "sha1": "4e167252fee0377fe8e22b862cfa174519c82649",
-                    "size": 237639
-                }
-            }
-        },
-        {
-            "name": "net.lenni0451.commons:unchecked:1.9.2",
-            "downloads": {
-                "artifact": {
-                    "path": "net/lenni0451/commons/unchecked/1.9.2/unchecked-1.9.2.jar",
-                    "url": "https://repo.maven.apache.org/maven2/net/lenni0451/commons/unchecked/1.9.2/unchecked-1.9.2.jar",
-                    "sha1": "21bc260b57ffdb90348f2e2b8c193308a2778861",
-                    "size": 9108
-                }
-            }
-        },
-        {
-            "name": "org.javassist:javassist:3.30.2-GA",
-            "downloads": {
-                "artifact": {
-                    "path": "org/javassist/javassist/3.30.2-GA/javassist-3.30.2-GA.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/javassist/javassist/3.30.2-GA/javassist-3.30.2-GA.jar",
-                    "sha1": "284580b5e42dfa1b8267058566435d9e93fae7f7",
-                    "size": 794714
-                }
-            }
-        },
-        {
-            "name": "com.ibm.icu:icu4j:78.3",
-            "downloads": {
-                "artifact": {
-                    "path": "com/ibm/icu/icu4j/78.3/icu4j-78.3.jar",
-                    "url": "https://repo.maven.apache.org/maven2/com/ibm/icu/icu4j/78.3/icu4j-78.3.jar",
-                    "sha1": "6a851a53bb1f25689fc418dcc8935b0d93580adf",
-                    "size": 15156073
-                }
-            }
-        },
-        {
-            "name": "org.jline:jline:4.1.3",
-            "downloads": {
-                "artifact": {
-                    "path": "org/jline/jline/4.1.3/jline-4.1.3.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/jline/jline/4.1.3/jline-4.1.3.jar",
-                    "sha1": "82988d8680e9f2360c7a876273279026a50b5834",
-                    "size": 1635198
-                }
-            }
-        },
-        {
-            "name": "org.jline:jline-native:4.1.3",
-            "downloads": {
-                "artifact": {
-                    "path": "org/jline/jline-native/4.1.3/jline-native-4.1.3.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/jline/jline-native/4.1.3/jline-native-4.1.3.jar",
-                    "sha1": "f8449379e67e4970efcdfdca7de648b71add4279",
-                    "size": 192165
-                }
-            }
-        },
-        {
-            "name": "net.java.jinput:jinput:2.0.10",
-            "downloads": {
-                "artifact": {
-                    "path": "net/java/jinput/jinput/2.0.10/jinput-2.0.10.jar",
-                    "url": "https://repo.maven.apache.org/maven2/net/java/jinput/jinput/2.0.10/jinput-2.0.10.jar",
-                    "sha1": "d0a9613a26328720f8055d7b9921e1e5fa6db557",
-                    "size": 205492
-                }
-            }
-        },
-        {
-            "name": "lzma:lzma:0.0.1",
-            "downloads": {
-                "artifact": {
-                    "path": "lzma/lzma/0.0.1/lzma-0.0.1.jar",
-                    "url": "https://libraries.minecraft.net/lzma/lzma/0.0.1/lzma-0.0.1.jar",
-                    "sha1": "521616dc7487b42bef0e803bd2fa3faf668101d7",
-                    "size": 5762
-                }
-            }
-        },
-        {
-            "name": "java3d:vecmath:1.5.2",
-            "downloads": {
-                "artifact": {
-                    "path": "java3d/vecmath/1.5.2/vecmath-1.5.2.jar",
-                    "url": "https://libraries.minecraft.net/java3d/vecmath/1.5.2/vecmath-1.5.2.jar",
-                    "sha1": "79846ba34cbd89e2422d74d53752f993dcc2ccaf",
-                    "size": 318956
-                }
-            }
-        },
-        {
-            "name": "net.sf.trove4j:core:3.1.0",
-            "downloads": {
-                "artifact": {
-                    "path": "net/sf/trove4j/core/3.1.0/core-3.1.0.jar",
-                    "url": "https://repo.maven.apache.org/maven2/net/sf/trove4j/core/3.1.0/core-3.1.0.jar",
-                    "sha1": "5fd0207b685536b29dd65c86f4b3bf89befb885c",
-                    "size": 2560395
-                }
-            }
-        },
-        {
-            "name": "net.sf.trove4j:experimental:3.1.0",
-            "downloads": {
-                "artifact": {
-                    "path": "net/sf/trove4j/experimental/3.1.0/experimental-3.1.0.jar",
-                    "url": "https://repo.maven.apache.org/maven2/net/sf/trove4j/experimental/3.1.0/experimental-3.1.0.jar",
-                    "sha1": "7ae04bc42178c53a30d602d0bbd77571cef4ceac",
-                    "size": 83341
-                }
-            }
-        },
-        {
-            "name": "net.sf.jopt-simple:jopt-simple:5.0.4",
-            "downloads": {
-                "artifact": {
-                    "path": "net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar",
-                    "url": "https://repo.maven.apache.org/maven2/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar",
-                    "sha1": "4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c",
-                    "size": 78146
-                }
-            }
-        },
-        {
-            "name": "com.github.oshi:oshi-core-ffm:7.3.2",
-            "downloads": {
-                "artifact": {
-                    "path": "com/github/oshi/oshi-core-ffm/7.3.2/oshi-core-ffm-7.3.2.jar",
-                    "url": "https://repo.maven.apache.org/maven2/com/github/oshi/oshi-core-ffm/7.3.2/oshi-core-ffm-7.3.2.jar",
-                    "sha1": "65733998074514d3300bfb189a0c3bd0d7a46a61",
-                    "size": 712720
-                }
-            }
-        },
-        {
-            "name": "com.github.oshi:oshi-common:7.3.2",
-            "downloads": {
-                "artifact": {
-                    "path": "com/github/oshi/oshi-common/7.3.2/oshi-common-7.3.2.jar",
-                    "url": "https://repo.maven.apache.org/maven2/com/github/oshi/oshi-common/7.3.2/oshi-common-7.3.2.jar",
-                    "sha1": "52c1631d1e2aff7a78c582622dd05a2b8e78d472",
-                    "size": 888528
-                }
-            }
-        },
-        {
-            "name": "net.java.dev.jna:jna:5.19.1",
-            "downloads": {
-                "artifact": {
-                    "path": "net/java/dev/jna/jna/5.19.1/jna-5.19.1.jar",
-                    "url": "https://repo.maven.apache.org/maven2/net/java/dev/jna/jna/5.19.1/jna-5.19.1.jar",
-                    "sha1": "ca303052cd617c1af2e2c8d344c98a706fb63143",
-                    "size": 1950853
-                }
-            }
-        },
-        {
-            "name": "net.java.dev.jna:jna-platform:5.19.1",
-            "downloads": {
-                "artifact": {
-                    "path": "net/java/dev/jna/jna-platform/5.19.1/jna-platform-5.19.1.jar",
-                    "url": "https://repo.maven.apache.org/maven2/net/java/dev/jna/jna-platform/5.19.1/jna-platform-5.19.1.jar",
-                    "sha1": "d1e54d9231da5ca3fa730d52960deaa555475468",
-                    "size": 1416385
-                }
-            }
-        },
-        {
-            "name": "it.unimi.dsi:fastutil:8.5.18",
-            "downloads": {
-                "artifact": {
-                    "path": "it/unimi/dsi/fastutil/8.5.18/fastutil-8.5.18.jar",
-                    "url": "https://repo.maven.apache.org/maven2/it/unimi/dsi/fastutil/8.5.18/fastutil-8.5.18.jar",
-                    "sha1": "a6cff377eecc19c2037bf31568a6d7106b50ba1f",
-                    "size": 23965563
-                }
-            }
-        },
-        {
-            "name": "com.google.guava:guava:33.6.0-jre",
-            "downloads": {
-                "artifact": {
-                    "path": "com/google/guava/guava/33.6.0-jre/guava-33.6.0-jre.jar",
-                    "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava/33.6.0-jre/guava-33.6.0-jre.jar",
-                    "sha1": "c376b13067cc99a5774403530953f7b05a91e218",
-                    "size": 3064793
-                }
-            }
-        },
-        {
-            "name": "com.google.guava:failureaccess:1.0.2",
-            "downloads": {
-                "artifact": {
-                    "path": "com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar",
-                    "url": "https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar",
-                    "sha1": "c4a06a64e650562f30b7bf9aaec1bfed43aca12b",
-                    "size": 4740
-                }
-            }
-        },
-        {
-            "name": "com.google.code.gson:gson:2.14.0",
-            "downloads": {
-                "artifact": {
-                    "path": "com/google/code/gson/gson/2.14.0/gson-2.14.0.jar",
-                    "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.14.0/gson-2.14.0.jar",
-                    "sha1": "efc0e34ede4e3204eaefb84a00e55e8c86634382",
-                    "size": 313604
-                }
-            }
-        },
-        {
-            "name": "org.apache.commons:commons-lang3:3.20.0",
-            "downloads": {
-                "artifact": {
-                    "path": "org/apache/commons/commons-lang3/3.20.0/commons-lang3-3.20.0.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.20.0/commons-lang3-3.20.0.jar",
-                    "sha1": "65897b3e5731220962e659e001904af3c3cbeba9",
-                    "size": 713862
-                }
-            }
-        },
-        {
-            "name": "org.apache.commons:commons-compress:1.28.0",
-            "downloads": {
-                "artifact": {
-                    "path": "org/apache/commons/commons-compress/1.28.0/commons-compress-1.28.0.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.28.0/commons-compress-1.28.0.jar",
-                    "sha1": "e482f2c7a88dac3c497e96aa420b6a769f59c8d7",
-                    "size": 1117221
-                }
-            }
-        },
-        {
-            "name": "commons-codec:commons-codec:1.22.0",
-            "downloads": {
-                "artifact": {
-                    "path": "commons-codec/commons-codec/1.22.0/commons-codec-1.22.0.jar",
-                    "url": "https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.22.0/commons-codec-1.22.0.jar",
-                    "sha1": "6b3eb4beb7058c2a638f5f17bcb388649fd339dd",
-                    "size": 420480
-                }
-            }
-        },
-        {
-            "name": "commons-io:commons-io:2.22.0",
-            "downloads": {
-                "artifact": {
-                    "path": "commons-io/commons-io/2.22.0/commons-io-2.22.0.jar",
-                    "url": "https://repo.maven.apache.org/maven2/commons-io/commons-io/2.22.0/commons-io-2.22.0.jar",
-                    "sha1": "5b1e18bc0ad651ed878029d83f88d9c8189fd51e",
-                    "size": 609182
-                }
-            }
-        },
-        {
-            "name": "commons-logging:commons-logging:1.4.0",
-            "downloads": {
-                "artifact": {
-                    "path": "commons-logging/commons-logging/1.4.0/commons-logging-1.4.0.jar",
-                    "url": "https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.4.0/commons-logging-1.4.0.jar",
-                    "sha1": "e8f6313365dfa0580e49c58837afc8caa9b4ce05",
-                    "size": 75828
-                }
-            }
-        },
-        {
-            "name": "org.apache.maven:maven-artifact:3.9.16",
-            "downloads": {
-                "artifact": {
-                    "path": "org/apache/maven/maven-artifact/3.9.16/maven-artifact-3.9.16.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/3.9.16/maven-artifact-3.9.16.jar",
-                    "sha1": "1176c6579a8a68508c3479ef72d514e71c98ddca",
-                    "size": 58857
-                }
-            }
-        },
-        {
-            "name": "org.apache.commons:commons-text:1.15.0",
-            "downloads": {
-                "artifact": {
-                    "path": "org/apache/commons/commons-text/1.15.0/commons-text-1.15.0.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-text/1.15.0/commons-text-1.15.0.jar",
-                    "sha1": "9899093aa40f0199d6c39b131b8f087cdb37e399",
-                    "size": 264873
-                }
-            }
-        },
-        {
-            "name": "org.tukaani:xz:1.12",
-            "downloads": {
-                "artifact": {
-                    "path": "org/tukaani/xz/1.12/xz-1.12.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/tukaani/xz/1.12/xz-1.12.jar",
-                    "sha1": "bb9703ba3753ab8665f65e6a25b3ddc7b09b1caf",
-                    "size": 168792
-                }
-            }
-        },
-        {
-            "name": "com.google.code.findbugs:jsr305:3.0.2",
-            "downloads": {
-                "artifact": {
-                    "path": "com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar",
-                    "url": "https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar",
-                    "sha1": "25ea2e8b0c338a877313bd4672d3fe056ea78f0d",
-                    "size": 19936
-                }
-            }
-        },
-        {
-            "name": "org.jspecify:jspecify:1.0.0",
-            "downloads": {
-                "artifact": {
-                    "path": "org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar",
-                    "sha1": "7425a601c1c7ec76645a78d22b8c6a627edee507",
-                    "size": 3819
-                }
-            }
-        },
-        {
-            "name": "org.apache.httpcomponents.core5:httpcore5:5.4.3",
-            "downloads": {
-                "artifact": {
-                    "path": "org/apache/httpcomponents/core5/httpcore5/5.4.3/httpcore5-5.4.3.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5/5.4.3/httpcore5-5.4.3.jar",
-                    "sha1": "32a0699fbcb103f5621c00983ee8f5aac080e4a6",
-                    "size": 955121
-                }
-            }
-        },
-        {
-            "name": "org.apache.httpcomponents.core5:httpcore5-h2:5.4.3",
-            "downloads": {
-                "artifact": {
-                    "path": "org/apache/httpcomponents/core5/httpcore5-h2/5.4.3/httpcore5-h2-5.4.3.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5-h2/5.4.3/httpcore5-h2-5.4.3.jar",
-                    "sha1": "33bcd37d645539d27c65e17420843fd7f6c0ebf4",
-                    "size": 263675
-                }
-            }
-        },
-        {
-            "name": "org.apache.httpcomponents.client5:httpclient5:5.6.1",
-            "downloads": {
-                "artifact": {
-                    "path": "org/apache/httpcomponents/client5/httpclient5/5.6.1/httpclient5-5.6.1.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/apache/httpcomponents/client5/httpclient5/5.6.1/httpclient5-5.6.1.jar",
-                    "sha1": "b418ba210ace28adf920f1decf64d673953d07cf",
-                    "size": 1054142
-                }
-            }
-        },
-        {
-            "name": "org.apache.httpcomponents:httpclient:4.5.14",
-            "downloads": {
-                "artifact": {
-                    "path": "org/apache/httpcomponents/httpclient/4.5.14/httpclient-4.5.14.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpclient/4.5.14/httpclient-4.5.14.jar",
-                    "sha1": "1194890e6f56ec29177673f2f12d0b8e627dec98",
-                    "size": 785639
-                }
-            }
-        },
-        {
-            "name": "org.apache.httpcomponents:httpcore:4.4.16",
-            "downloads": {
-                "artifact": {
-                    "path": "org/apache/httpcomponents/httpcore/4.4.16/httpcore-4.4.16.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore/4.4.16/httpcore-4.4.16.jar",
-                    "sha1": "51cf043c87253c9f58b539c9f7e44c8894223850",
-                    "size": 327891
-                }
-            }
-        },
-        {
-            "name": "io.netty:netty-codec-base:4.2.15.Final",
-            "downloads": {
-                "artifact": {
-                    "path": "io/netty/netty-codec-base/4.2.15.Final/netty-codec-base-4.2.15.Final.jar",
-                    "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-base/4.2.15.Final/netty-codec-base-4.2.15.Final.jar",
-                    "sha1": "e97149fdd5fb04858efa90e314651c8d700dc68b",
-                    "size": 152914
-                }
-            }
-        },
-        {
-            "name": "io.netty:netty-buffer:4.2.15.Final",
-            "downloads": {
-                "artifact": {
-                    "path": "io/netty/netty-buffer/4.2.15.Final/netty-buffer-4.2.15.Final.jar",
-                    "url": "https://repo.maven.apache.org/maven2/io/netty/netty-buffer/4.2.15.Final/netty-buffer-4.2.15.Final.jar",
-                    "sha1": "2beb620803bf871cda2dd5d46b8f831e8015dd34",
-                    "size": 371912
-                }
-            }
-        },
-        {
-            "name": "io.netty:netty-common:4.2.15.Final",
-            "downloads": {
-                "artifact": {
-                    "path": "io/netty/netty-common/4.2.15.Final/netty-common-4.2.15.Final.jar",
-                    "url": "https://repo.maven.apache.org/maven2/io/netty/netty-common/4.2.15.Final/netty-common-4.2.15.Final.jar",
-                    "sha1": "7222492c1af9c2d4d78d521eea340a619e242fda",
-                    "size": 818260
-                }
-            }
-        },
-        {
-            "name": "io.netty:netty-handler:4.2.15.Final",
-            "downloads": {
-                "artifact": {
-                    "path": "io/netty/netty-handler/4.2.15.Final/netty-handler-4.2.15.Final.jar",
-                    "url": "https://repo.maven.apache.org/maven2/io/netty/netty-handler/4.2.15.Final/netty-handler-4.2.15.Final.jar",
-                    "sha1": "d5344afd1148e3b9927a74be019605ebb0937a93",
-                    "size": 586442
-                }
-            }
-        },
-        {
-            "name": "io.netty:netty-resolver:4.2.15.Final",
-            "downloads": {
-                "artifact": {
-                    "path": "io/netty/netty-resolver/4.2.15.Final/netty-resolver-4.2.15.Final.jar",
-                    "url": "https://repo.maven.apache.org/maven2/io/netty/netty-resolver/4.2.15.Final/netty-resolver-4.2.15.Final.jar",
-                    "sha1": "b961a16d379b508b473e064ba06842bba280f4e3",
-                    "size": 32977
-                }
-            }
-        },
-        {
-            "name": "io.netty:netty-transport:4.2.15.Final",
-            "downloads": {
-                "artifact": {
-                    "path": "io/netty/netty-transport/4.2.15.Final/netty-transport-4.2.15.Final.jar",
-                    "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport/4.2.15.Final/netty-transport-4.2.15.Final.jar",
-                    "sha1": "a000c3a6196ee40207b73ac619dcb339409dd62f",
-                    "size": 549606
-                }
-            }
-        },
-        {
-            "name": "io.netty:netty-transport-native-unix-common:4.2.15.Final-linux-x86_64",
-            "downloads": {
-                "artifact": {
-                    "path": "io/netty/netty-transport-native-unix-common/4.2.15.Final/netty-transport-native-unix-common-4.2.15.Final-linux-x86_64.jar",
-                    "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-unix-common/4.2.15.Final/netty-transport-native-unix-common-4.2.15.Final-linux-x86_64.jar",
-                    "sha1": "653fb56a1ea10cbbc24bbec3c94dddaa96bf9f1a",
-                    "size": 77479
-                }
-            }
-        },
-        {
-            "name": "io.netty:netty-transport-classes-epoll:4.2.15.Final",
-            "downloads": {
-                "artifact": {
-                    "path": "io/netty/netty-transport-classes-epoll/4.2.15.Final/netty-transport-classes-epoll-4.2.15.Final.jar",
-                    "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-classes-epoll/4.2.15.Final/netty-transport-classes-epoll-4.2.15.Final.jar",
-                    "sha1": "44bafba9c9993800e955b365bba4981326f3f3b1",
-                    "size": 159908
-                }
-            }
-        },
-        {
-            "name": "io.netty:netty-transport-native-epoll:4.2.15.Final-linux-x86_64",
-            "downloads": {
-                "artifact": {
-                    "path": "io/netty/netty-transport-native-epoll/4.2.15.Final/netty-transport-native-epoll-4.2.15.Final-linux-x86_64.jar",
-                    "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-epoll/4.2.15.Final/netty-transport-native-epoll-4.2.15.Final-linux-x86_64.jar",
-                    "sha1": "ce256127f8ed3f076756f1f4dcb5877d65d1f1c2",
-                    "size": 42314
-                }
-            }
-        },
-        {
-            "name": "io.netty:netty-codec-http:4.2.15.Final",
-            "downloads": {
-                "artifact": {
-                    "path": "io/netty/netty-codec-http/4.2.15.Final/netty-codec-http-4.2.15.Final.jar",
-                    "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-http/4.2.15.Final/netty-codec-http-4.2.15.Final.jar",
-                    "sha1": "e611826aa054371bb9a17f27bdb05755a4cac5f0",
-                    "size": 674986
-                }
-            }
-        },
-        {
-            "name": "io.netty:netty-codec-http2:4.2.15.Final",
-            "downloads": {
-                "artifact": {
-                    "path": "io/netty/netty-codec-http2/4.2.15.Final/netty-codec-http2-4.2.15.Final.jar",
-                    "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-http2/4.2.15.Final/netty-codec-http2-4.2.15.Final.jar",
-                    "sha1": "c70540243427c8c952473f55813c6d459817de42",
-                    "size": 494121
-                }
-            }
-        },
-        {
-            "name": "io.netty:netty-codec-dns:4.2.15.Final",
-            "downloads": {
-                "artifact": {
-                    "path": "io/netty/netty-codec-dns/4.2.15.Final/netty-codec-dns-4.2.15.Final.jar",
-                    "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-dns/4.2.15.Final/netty-codec-dns-4.2.15.Final.jar",
-                    "sha1": "3da23523d91eaf8af81d2b9080a61d9b1af0762c",
-                    "size": 71118
-                }
-            }
-        },
-        {
-            "name": "io.netty:netty-codec-compression:4.2.15.Final",
-            "downloads": {
-                "artifact": {
-                    "path": "io/netty/netty-codec-compression/4.2.15.Final/netty-codec-compression-4.2.15.Final.jar",
-                    "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-compression/4.2.15.Final/netty-codec-compression-4.2.15.Final.jar",
-                    "sha1": "89fc4a20b7ae6af974304b1695405e62c4f9b16d",
-                    "size": 183091
-                }
-            }
-        },
-        {
-            "name": "io.netty:netty-resolver-dns:4.2.15.Final",
-            "downloads": {
-                "artifact": {
-                    "path": "io/netty/netty-resolver-dns/4.2.15.Final/netty-resolver-dns-4.2.15.Final.jar",
-                    "url": "https://repo.maven.apache.org/maven2/io/netty/netty-resolver-dns/4.2.15.Final/netty-resolver-dns-4.2.15.Final.jar",
-                    "sha1": "1b3eaebe62b905c780e181b5f3fd18c013ca73a4",
-                    "size": 174348
-                }
-            }
-        },
-        {
-            "name": "jakarta.xml.ws:jakarta.xml.ws-api:4.0.3",
-            "downloads": {
-                "artifact": {
-                    "path": "jakarta/xml/ws/jakarta.xml.ws-api/4.0.3/jakarta.xml.ws-api-4.0.3.jar",
-                    "url": "https://repo.maven.apache.org/maven2/jakarta/xml/ws/jakarta.xml.ws-api/4.0.3/jakarta.xml.ws-api-4.0.3.jar",
-                    "sha1": "30b8a7abd7b3958461d8256db31816dd2ae6eb85",
-                    "size": 77638
-                }
-            }
-        },
-        {
-            "name": "jakarta.activation:jakarta.activation-api:2.1.4",
-            "downloads": {
-                "artifact": {
-                    "path": "jakarta/activation/jakarta.activation-api/2.1.4/jakarta.activation-api-2.1.4.jar",
-                    "url": "https://repo.maven.apache.org/maven2/jakarta/activation/jakarta.activation-api/2.1.4/jakarta.activation-api-2.1.4.jar",
-                    "sha1": "9e5c2a0d75dde71a0bedc4dbdbe47b78a5dc50f8",
-                    "size": 67380
-                }
-            }
-        },
-        {
-            "name": "jakarta.annotation:jakarta.annotation-api:3.0.0",
-            "downloads": {
-                "artifact": {
-                    "path": "jakarta/annotation/jakarta.annotation-api/3.0.0/jakarta.annotation-api-3.0.0.jar",
-                    "url": "https://repo.maven.apache.org/maven2/jakarta/annotation/jakarta.annotation-api/3.0.0/jakarta.annotation-api-3.0.0.jar",
-                    "sha1": "54f928fadec906a99d558536756d171917b9d936",
-                    "size": 26378
-                }
-            }
-        },
-        {
-            "name": "jakarta.xml.bind:jakarta.xml.bind-api:4.0.5",
-            "downloads": {
-                "artifact": {
-                    "path": "jakarta/xml/bind/jakarta.xml.bind-api/4.0.5/jakarta.xml.bind-api-4.0.5.jar",
-                    "url": "https://repo.maven.apache.org/maven2/jakarta/xml/bind/jakarta.xml.bind-api/4.0.5/jakarta.xml.bind-api-4.0.5.jar",
-                    "sha1": "161811f36cad3c65991502e80317f2f6703361df",
-                    "size": 131219
-                }
-            }
-        },
-        {
-            "name": "jakarta.inject:jakarta.inject-api:2.0.1",
-            "downloads": {
-                "artifact": {
-                    "path": "jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar",
-                    "url": "https://repo.maven.apache.org/maven2/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar",
-                    "sha1": "4c28afe1991a941d7702fe1362c365f0a8641d1e",
-                    "size": 10681
-                }
-            }
-        },
-        {
-            "name": "org.apache.logging.log4j:log4j-api:2.26.0",
-            "downloads": {
-                "artifact": {
-                    "path": "org/apache/logging/log4j/log4j-api/2.26.0/log4j-api-2.26.0.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-api/2.26.0/log4j-api-2.26.0.jar",
-                    "sha1": "ad52af0ecf054a7e3f275a2e180ee06d9c490951",
-                    "size": 351126
-                }
-            }
-        },
-        {
-            "name": "org.apache.logging.log4j:log4j-core:2.26.0",
-            "downloads": {
-                "artifact": {
-                    "path": "org/apache/logging/log4j/log4j-core/2.26.0/log4j-core-2.26.0.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-core/2.26.0/log4j-core-2.26.0.jar",
-                    "sha1": "d267ca60b27ddb075e0b4e75e7875859717bf85f",
-                    "size": 2015101
-                }
-            }
-        },
-        {
-            "name": "org.apache.logging.log4j:log4j-slf4j2-impl:2.26.0",
-            "downloads": {
-                "artifact": {
-                    "path": "org/apache/logging/log4j/log4j-slf4j2-impl/2.26.0/log4j-slf4j2-impl-2.26.0.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-slf4j2-impl/2.26.0/log4j-slf4j2-impl-2.26.0.jar",
-                    "sha1": "668c0f0e813d83f00a7182533aa658ec7e7a0a0d",
-                    "size": 30211
-                }
-            }
-        },
-        {
-            "name": "org.slf4j:slf4j-api:2.0.18",
-            "downloads": {
-                "artifact": {
-                    "path": "org/slf4j/slf4j-api/2.0.18/slf4j-api-2.0.18.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.18/slf4j-api-2.0.18.jar",
-                    "sha1": "78a9e7a37cd6360e0b818e86341b24123d28d4df",
-                    "size": 69982
-                }
-            }
-        },
-        {
-            "name": "org.glassfish.jaxb:jaxb-runtime:4.0.9",
-            "downloads": {
-                "artifact": {
-                    "path": "org/glassfish/jaxb/jaxb-runtime/4.0.9/jaxb-runtime-4.0.9.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/glassfish/jaxb/jaxb-runtime/4.0.9/jaxb-runtime-4.0.9.jar",
-                    "sha1": "500c199572538675d2819c938fbafe34935d8d6b",
-                    "size": 922445
-                }
-            }
-        },
-        {
-            "name": "org.glassfish.jaxb:jaxb-core:4.0.9",
-            "downloads": {
-                "artifact": {
-                    "path": "org/glassfish/jaxb/jaxb-core/4.0.9/jaxb-core-4.0.9.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/glassfish/jaxb/jaxb-core/4.0.9/jaxb-core-4.0.9.jar",
-                    "sha1": "3f32ec949d109d666fa30994223d1c25a47b105f",
-                    "size": 139417
-                }
-            }
-        },
-        {
-            "name": "com.sun.istack:istack-commons-runtime:4.2.0",
-            "downloads": {
-                "artifact": {
-                    "path": "com/sun/istack/istack-commons-runtime/4.2.0/istack-commons-runtime-4.2.0.jar",
-                    "url": "https://repo.maven.apache.org/maven2/com/sun/istack/istack-commons-runtime/4.2.0/istack-commons-runtime-4.2.0.jar",
-                    "sha1": "131351109ff27c4aa0958a988bb273e879687232",
-                    "size": 25789
-                }
-            }
-        },
-        {
-            "name": "org.glassfish.corba:glassfish-corba-omgapi:5.0.2",
-            "downloads": {
-                "artifact": {
-                    "path": "org/glassfish/corba/glassfish-corba-omgapi/5.0.2/glassfish-corba-omgapi-5.0.2.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/glassfish/corba/glassfish-corba-omgapi/5.0.2/glassfish-corba-omgapi-5.0.2.jar",
-                    "sha1": "5707c4c83d8ec7cf417ef2708fa539ff9204a1f4",
-                    "size": 1411404
-                }
-            }
-        },
-        {
-            "name": "org.openjdk.nashorn:nashorn-core:15.7",
-            "downloads": {
-                "artifact": {
-                    "path": "org/openjdk/nashorn/nashorn-core/15.7/nashorn-core-15.7.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/openjdk/nashorn/nashorn-core/15.7/nashorn-core-15.7.jar",
-                    "sha1": "f959627b97cb21316906d3634fecf4ec04016bcd",
-                    "size": 2139093
-                }
-            }
-        },
-        {
-            "name": "ca.weblite:java-objc-bridge:1.2",
-            "downloads": {
-                "artifact": {
-                    "path": "ca/weblite/java-objc-bridge/1.2/java-objc-bridge-1.2.jar",
-                    "url": "https://repo.maven.apache.org/maven2/ca/weblite/java-objc-bridge/1.2/java-objc-bridge-1.2.jar",
-                    "sha1": "af8ba4c82a8979d07319f74278312af6c1cd61a5",
-                    "size": 1476301
-                }
-            }
-        },
-        {
-            "name": "org.joml:joml:1.10.9",
-            "downloads": {
-                "artifact": {
-                    "path": "org/joml/joml/1.10.9/joml-1.10.9.jar",
-                    "url": "https://repo.maven.apache.org/maven2/org/joml/joml/1.10.9/joml-1.10.9.jar",
-                    "sha1": "438e036486bad66b189bff385dd07dea4f74a146",
-                    "size": 814581
-                }
-            }
-        },
-        {
-            "name": "io.github.classgraph:classgraph:4.8.184",
-            "downloads": {
-                "artifact": {
-                    "path": "io/github/classgraph/classgraph/4.8.184/classgraph-4.8.184.jar",
-                    "url": "https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/4.8.184/classgraph-4.8.184.jar",
-                    "sha1": "a4f7ddec0f831dcf7ec3db32ae2c7e628c89f1a6",
-                    "size": 586966
-                }
-            }
-        },
-        {
-            "name": "com.cleanroommc:cleanmix:0.7.2",
-            "downloads": {
-                "artifact": {
-                    "path": "com/cleanroommc/cleanmix/0.7.2/cleanmix-0.7.2.jar",
-                    "url": "https://repo.cleanroommc.com/releases/com/cleanroommc/cleanmix/0.7.2/cleanmix-0.7.2.jar",
-                    "sha1": "b8793a2f5b29799853dc4bf070707f91112ea2ed",
-                    "size": 1095887
-                }
-            }
-        },
-        {
-            "name": "com.cleanroommc:mixinextras-common:0.5.5",
-            "downloads": {
-                "artifact": {
-                    "path": "com/cleanroommc/mixinextras-common/0.5.5/mixinextras-common-0.5.5.jar",
-                    "url": "https://repo.cleanroommc.com/releases/com/cleanroommc/mixinextras-common/0.5.5/mixinextras-common-0.5.5.jar",
-                    "sha1": "05a822b77f347f39bd821c2c4759a22686800e05",
-                    "size": 725959
-                }
-            }
+  "formatVersion": 1,
+  "name": "Cleanroom",
+  "uid": "net.minecraftforge",
+  "version": "0.7.19-alpha",
+  "requires": [
+    {
+      "uid": "net.minecraft",
+      "equals": "1.12.2"
+    },
+    {
+      "uid": "org.lwjgl",
+      "equals": "3.4.3"
+    }
+  ],
+  "mainClass": "top.outlands.foundation.boot.Foundation",
+  "compatibleJavaMajors": [
+    25
+  ],
+  "compatibleJavaName": "java-runtime-epsilon",
+  "+tweakers": [
+    "net.minecraftforge.fml.common.launcher.FMLTweaker"
+  ],
+  "+traits": [
+    "FirstThreadOnMacOS"
+  ],
+  "libraries": [
+    {
+      "name": "ca.weblite:java-objc-bridge:1.2",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/ca/weblite/java-objc-bridge/1.2/java-objc-bridge-1.2.jar",
+          "sha1": "af8ba4c82a8979d07319f74278312af6c1cd61a5",
+          "size": 1476301
         }
-    ],
-    "mainClass": "top.outlands.foundation.boot.Foundation",
-    "name": "Cleanroom",
-    "releaseTime": "2021-12-13T04:40:03+00:00",
-    "requires": [
-        {
-            "equals": "1.12.2",
-            "uid": "net.minecraft"
+      }
+    },
+    {
+      "name": "com.cleanroommc:cleanmix:0.10.0",
+      "downloads": {
+        "artifact": {
+          "url": "https://maven.cleanroommc.com/com/cleanroommc/cleanmix/0.10.0/cleanmix-0.10.0.jar",
+          "sha1": "4e991dc4adaad9db16256611aa4b2501fcdb7e4f",
+          "size": 1146833
         }
-    ],
-    "uid": "net.minecraftforge",
-    "version": "0.6.11-alpha"
+      }
+    },
+    {
+      "name": "com.cleanroommc:cleanroom:0.7.19-alpha:universal",
+      "downloads": {
+        "artifact": {
+          "url": "https://maven.cleanroommc.com/com/cleanroommc/cleanroom/0.7.19-alpha/cleanroom-0.7.19-alpha-universal.jar",
+          "sha1": "7cd92fae9f4317eb9e06f8a97fbf7db4eccb5ac1",
+          "size": 12821282
+        }
+      }
+    },
+    {
+      "name": "com.cleanroommc:lwjgly:2.8.0",
+      "downloads": {
+        "artifact": {
+          "url": "https://maven.cleanroommc.com/com/cleanroommc/lwjgly/2.8.0/lwjgly-2.8.0.jar",
+          "sha1": "86432a20217134246599b5ad30e59bcce3674167",
+          "size": 622729
+        }
+      }
+    },
+    {
+      "name": "com.cleanroommc:mcttf:0.1.0",
+      "downloads": {
+        "artifact": {
+          "url": "https://maven.cleanroommc.com/com/cleanroommc/mcttf/0.1.0/mcttf-0.1.0.jar",
+          "sha1": "107b4dda1298358ccab9f5d44c4cb9538ecfab81",
+          "size": 58990
+        }
+      }
+    },
+    {
+      "name": "com.cleanroommc:mixinextras-common:0.5.6",
+      "downloads": {
+        "artifact": {
+          "url": "https://maven.cleanroommc.com/com/cleanroommc/mixinextras-common/0.5.6/mixinextras-common-0.5.6.jar",
+          "sha1": "c5d1dd37305763cf343a46380ab3ff4b43b5313a",
+          "size": 726019
+        }
+      }
+    },
+    {
+      "name": "com.github.oshi:oshi-common:7.7.1",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/com/github/oshi/oshi-common/7.7.1/oshi-common-7.7.1.jar",
+          "sha1": "b0af67079d83f802aa1dccedd41f75b339f1373a",
+          "size": 1080318
+        }
+      }
+    },
+    {
+      "name": "com.github.oshi:oshi-core-ffm:7.7.1",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/com/github/oshi/oshi-core-ffm/7.7.1/oshi-core-ffm-7.7.1.jar",
+          "sha1": "dcd5ff1ad4d87dbcfd1db2de9957b77c52379139",
+          "size": 719437
+        }
+      }
+    },
+    {
+      "name": "com.google.code.findbugs:jsr305:2.0.1",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/2.0.1/jsr305-2.0.1.jar",
+          "sha1": "516c03b21d50a644d538de0f0369c620989cd8f0",
+          "size": 31866
+        }
+      }
+    },
+    {
+      "name": "com.google.code.gson:gson:2.14.0",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.14.0/gson-2.14.0.jar",
+          "sha1": "efc0e34ede4e3204eaefb84a00e55e8c86634382",
+          "size": 313604
+        }
+      }
+    },
+    {
+      "name": "com.google.errorprone:error_prone_annotations:2.48.0",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.48.0/error_prone_annotations-2.48.0.jar",
+          "sha1": "bbe30942a31d1778c74cb272321267eca82dc708",
+          "size": 20255
+        }
+      }
+    },
+    {
+      "name": "com.google.guava:failureaccess:1.0.3",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar",
+          "sha1": "aeaffd00d57023a2c947393ed251f0354f0985fc",
+          "size": 10763
+        }
+      }
+    },
+    {
+      "name": "com.google.guava:guava:33.6.0-jre",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava/33.6.0-jre/guava-33.6.0-jre.jar",
+          "sha1": "c376b13067cc99a5774403530953f7b05a91e218",
+          "size": 3064793
+        }
+      }
+    },
+    {
+      "name": "com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar",
+          "sha1": "b421526c5f297295adef1c886e5246c39d4ac629",
+          "size": 2199
+        }
+      }
+    },
+    {
+      "name": "com.google.j2objc:j2objc-annotations:3.1",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1.jar",
+          "sha1": "a892ca9507839bbdb900d64310ac98256cab992f",
+          "size": 16762
+        }
+      }
+    },
+    {
+      "name": "com.ibm.icu:icu4j:78.3",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/com/ibm/icu/icu4j/78.3/icu4j-78.3.jar",
+          "sha1": "6a851a53bb1f25689fc418dcc8935b0d93580adf",
+          "size": 15156073
+        }
+      }
+    },
+    {
+      "name": "com.sun.istack:istack-commons-runtime:4.2.0",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/com/sun/istack/istack-commons-runtime/4.2.0/istack-commons-runtime-4.2.0.jar",
+          "sha1": "131351109ff27c4aa0958a988bb273e879687232",
+          "size": 25789
+        }
+      }
+    },
+    {
+      "name": "commons-codec:commons-codec:1.22.0",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.22.0/commons-codec-1.22.0.jar",
+          "sha1": "6b3eb4beb7058c2a638f5f17bcb388649fd339dd",
+          "size": 420480
+        }
+      }
+    },
+    {
+      "name": "commons-io:commons-io:2.22.0",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/commons-io/commons-io/2.22.0/commons-io-2.22.0.jar",
+          "sha1": "5b1e18bc0ad651ed878029d83f88d9c8189fd51e",
+          "size": 609182
+        }
+      }
+    },
+    {
+      "name": "commons-logging:commons-logging:1.4.0",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.4.0/commons-logging-1.4.0.jar",
+          "sha1": "e8f6313365dfa0580e49c58837afc8caa9b4ce05",
+          "size": 75828
+        }
+      }
+    },
+    {
+      "name": "io.github.classgraph:classgraph:4.8.184",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/4.8.184/classgraph-4.8.184.jar",
+          "sha1": "a4f7ddec0f831dcf7ec3db32ae2c7e628c89f1a6",
+          "size": 586966
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-all:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-all/4.2.16.Final/netty-all-4.2.16.Final.jar",
+          "sha1": "65ecfa91f2e50f156f89ab999c20473d6bbc1052",
+          "size": 4924
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-buffer:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-buffer/4.2.16.Final/netty-buffer-4.2.16.Final.jar",
+          "sha1": "05397ef65dcb60670e0e0dba4854522873af3070",
+          "size": 378032
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-codec-base:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-base/4.2.16.Final/netty-codec-base-4.2.16.Final.jar",
+          "sha1": "01a01d45a9efc228c6d747525848b065e0656b5f",
+          "size": 155355
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-codec-classes-quic:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-classes-quic/4.2.16.Final/netty-codec-classes-quic-4.2.16.Final.jar",
+          "sha1": "29e04d2f81b70c0b9e2646030dddc878786015be",
+          "size": 265344
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-codec-compression:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-compression/4.2.16.Final/netty-codec-compression-4.2.16.Final.jar",
+          "sha1": "bdbbcfcdbe217b95c14a04df4fc5d31213d5c27c",
+          "size": 183349
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-codec-dns:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-dns/4.2.16.Final/netty-codec-dns-4.2.16.Final.jar",
+          "sha1": "07533d77b74323f20848e5d8051b1dcec0336bb8",
+          "size": 71406
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-codec-haproxy:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-haproxy/4.2.16.Final/netty-codec-haproxy-4.2.16.Final.jar",
+          "sha1": "42afb55a64b8bad73fe2580927724c4068394b39",
+          "size": 39193
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-codec-http2:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-http2/4.2.16.Final/netty-codec-http2-4.2.16.Final.jar",
+          "sha1": "7af476eb447afe6e933938f09a5097823cf6c46c",
+          "size": 496150
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-codec-http3:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-http3/4.2.16.Final/netty-codec-http3-4.2.16.Final.jar",
+          "sha1": "506ab30d26e401aeb52922b9baf000d17f355957",
+          "size": 225991
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-codec-http:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-http/4.2.16.Final/netty-codec-http-4.2.16.Final.jar",
+          "sha1": "b5e0715df90047ee5a0138c8f704f43c751009e4",
+          "size": 678387
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-codec-marshalling:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-marshalling/4.2.16.Final/netty-codec-marshalling-4.2.16.Final.jar",
+          "sha1": "8fa72501beb27e474e339a4259f4de8e2f628dad",
+          "size": 20377
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-codec-memcache:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-memcache/4.2.16.Final/netty-codec-memcache-4.2.16.Final.jar",
+          "sha1": "4be33e7be80222dbbb00f3fbd6f1b2d7f956b14d",
+          "size": 48502
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-codec-mqtt:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-mqtt/4.2.16.Final/netty-codec-mqtt-4.2.16.Final.jar",
+          "sha1": "fca239eea71abeede7a27a851045ba407ddff21f",
+          "size": 113435
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-codec-native-quic:4.2.16.Final:linux-aarch_64",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-native-quic/4.2.16.Final/netty-codec-native-quic-4.2.16.Final-linux-aarch_64.jar",
+          "sha1": "19a23720a19f3d37038ad98d9d096e10a269e42d",
+          "size": 2602076
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-codec-native-quic:4.2.16.Final:linux-x86_64",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-native-quic/4.2.16.Final/netty-codec-native-quic-4.2.16.Final-linux-x86_64.jar",
+          "sha1": "d2508e60272931ae0fa56e4b4db9430f880f34b7",
+          "size": 2748609
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-codec-native-quic:4.2.16.Final:osx-aarch_64",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-native-quic/4.2.16.Final/netty-codec-native-quic-4.2.16.Final-osx-aarch_64.jar",
+          "sha1": "4f08dddd953f49291d9a43bcde0f8d96cf8c2dcf",
+          "size": 2343939
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-codec-native-quic:4.2.16.Final:osx-x86_64",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-native-quic/4.2.16.Final/netty-codec-native-quic-4.2.16.Final-osx-x86_64.jar",
+          "sha1": "db28f6e4771837c0d7b14c691a03d73e1ee42f42",
+          "size": 2494977
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-codec-native-quic:4.2.16.Final:windows-x86_64",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-native-quic/4.2.16.Final/netty-codec-native-quic-4.2.16.Final-windows-x86_64.jar",
+          "sha1": "6f4fa17b350d63f6e8d7043a0f3e944fc97bc49f",
+          "size": 1546315
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-codec-protobuf:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-protobuf/4.2.16.Final/netty-codec-protobuf-4.2.16.Final.jar",
+          "sha1": "bbd61e19ebbad9a3da1856da418316b2a3fbdbde",
+          "size": 15108
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-codec-redis:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-redis/4.2.16.Final/netty-codec-redis-4.2.16.Final.jar",
+          "sha1": "4d27efa32f8631baa97f1ed3e63c9febd400c3f5",
+          "size": 48727
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-codec-smtp:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-smtp/4.2.16.Final/netty-codec-smtp-4.2.16.Final.jar",
+          "sha1": "d25fa1d1f6d6735ded9d1160e66643307b8b274e",
+          "size": 23729
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-codec-socks:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-socks/4.2.16.Final/netty-codec-socks-4.2.16.Final.jar",
+          "sha1": "0d227dd8807b28382ade355eaae4678d4a7cd13c",
+          "size": 132178
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-codec-stomp:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-stomp/4.2.16.Final/netty-codec-stomp-4.2.16.Final.jar",
+          "sha1": "0e3678d58509546d54c1cb2fcac566115727ddc0",
+          "size": 37284
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-codec-xml:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-xml/4.2.16.Final/netty-codec-xml-4.2.16.Final.jar",
+          "sha1": "2975be7e9fc48ec00dba7b01638dd0f8f34ba9be",
+          "size": 23526
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-codec:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec/4.2.16.Final/netty-codec-4.2.16.Final.jar",
+          "sha1": "5ff5de5c29d6aa51bd4a52dac6abef7a6c2a8aae",
+          "size": 3953
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-common:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-common/4.2.16.Final/netty-common-4.2.16.Final.jar",
+          "sha1": "c2bc7fa5acfa2afc777e944d84f0aa65559cc81e",
+          "size": 819965
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-handler-proxy:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-handler-proxy/4.2.16.Final/netty-handler-proxy-4.2.16.Final.jar",
+          "sha1": "df9f359db740a1dd2d3a02608cb8b43daf63c9d2",
+          "size": 26791
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-handler-ssl-ocsp:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-handler-ssl-ocsp/4.2.16.Final/netty-handler-ssl-ocsp-4.2.16.Final.jar",
+          "sha1": "eac493d90d4213f271585c607f2f4aa2045d2c22",
+          "size": 29486
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-handler:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-handler/4.2.16.Final/netty-handler-4.2.16.Final.jar",
+          "sha1": "cc82873ae4b6d14effe480740ad838de09add70d",
+          "size": 587814
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-resolver-dns-classes-macos:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-resolver-dns-classes-macos/4.2.16.Final/netty-resolver-dns-classes-macos-4.2.16.Final.jar",
+          "sha1": "d0acd35178a860b0e1832fdd748137968e44feb6",
+          "size": 9842
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-resolver-dns-native-macos:4.2.16.Final:osx-aarch_64",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-resolver-dns-native-macos/4.2.16.Final/netty-resolver-dns-native-macos-4.2.16.Final-osx-aarch_64.jar",
+          "sha1": "22daeb917287455801fa4a123110bd513514246e",
+          "size": 20781
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-resolver-dns-native-macos:4.2.16.Final:osx-x86_64",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-resolver-dns-native-macos/4.2.16.Final/netty-resolver-dns-native-macos-4.2.16.Final-osx-x86_64.jar",
+          "sha1": "0398f969a870b666bb6fbc92ed1ce974608dc61c",
+          "size": 20433
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-resolver-dns:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-resolver-dns/4.2.16.Final/netty-resolver-dns-4.2.16.Final.jar",
+          "sha1": "efbe0a1f5bf910c3d9a4ebef53fd3c982543dde6",
+          "size": 174347
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-resolver:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-resolver/4.2.16.Final/netty-resolver-4.2.16.Final.jar",
+          "sha1": "fcea6d64273b59ab9127b68c16ae98af34642139",
+          "size": 32975
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-transport-classes-epoll:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-classes-epoll/4.2.16.Final/netty-transport-classes-epoll-4.2.16.Final.jar",
+          "sha1": "cf90c7b892e284ba9f1545dce170168369b3b9d6",
+          "size": 159935
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-transport-classes-io_uring:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-classes-io_uring/4.2.16.Final/netty-transport-classes-io_uring-4.2.16.Final.jar",
+          "sha1": "d4788328f8a2145e26d6e80f2f3ddc2f73bc24a4",
+          "size": 195522
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-transport-classes-kqueue:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-classes-kqueue/4.2.16.Final/netty-transport-classes-kqueue-4.2.16.Final.jar",
+          "sha1": "0fa2bcf8c71626510f6fae173f78182117b70f7a",
+          "size": 116819
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-transport-native-epoll:4.2.16.Final:linux-aarch_64",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-epoll/4.2.16.Final/netty-transport-native-epoll-4.2.16.Final-linux-aarch_64.jar",
+          "sha1": "eed34f3b37b4c46a0cbb49456ccc4e3bd7195e4c",
+          "size": 43899
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-transport-native-epoll:4.2.16.Final:linux-riscv64",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-epoll/4.2.16.Final/netty-transport-native-epoll-4.2.16.Final-linux-riscv64.jar",
+          "sha1": "3fbb6d9aa97f86b5c2868b7e7149ada325f57daa",
+          "size": 38194
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-transport-native-epoll:4.2.16.Final:linux-x86_64",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-epoll/4.2.16.Final/netty-transport-native-epoll-4.2.16.Final-linux-x86_64.jar",
+          "sha1": "439c24f5c27c220deb042b42e4048d606edeb78d",
+          "size": 42393
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-transport-native-io_uring:4.2.16.Final:linux-aarch_64",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-io_uring/4.2.16.Final/netty-transport-native-io_uring-4.2.16.Final-linux-aarch_64.jar",
+          "sha1": "077402a81d80186301463e0be5f2425f1b43cf4c",
+          "size": 43044
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-transport-native-io_uring:4.2.16.Final:linux-riscv64",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-io_uring/4.2.16.Final/netty-transport-native-io_uring-4.2.16.Final-linux-riscv64.jar",
+          "sha1": "b3fbc3b04eed8e89f284484e45989f718f58a085",
+          "size": 37167
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-transport-native-io_uring:4.2.16.Final:linux-x86_64",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-io_uring/4.2.16.Final/netty-transport-native-io_uring-4.2.16.Final-linux-x86_64.jar",
+          "sha1": "cd2900ef8eedf232ac9dbc1b6140267d720d4272",
+          "size": 42589
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-transport-native-kqueue:4.2.16.Final:osx-aarch_64",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-kqueue/4.2.16.Final/netty-transport-native-kqueue-4.2.16.Final-osx-aarch_64.jar",
+          "sha1": "ddb942cad6c0e978caa2215757512b36c5ffacec",
+          "size": 27482
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-transport-native-kqueue:4.2.16.Final:osx-x86_64",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-kqueue/4.2.16.Final/netty-transport-native-kqueue-4.2.16.Final-osx-x86_64.jar",
+          "sha1": "dd9d41b06355a6a1815d902ee087a693aab83755",
+          "size": 26737
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-transport-native-unix-common:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-unix-common/4.2.16.Final/netty-transport-native-unix-common-4.2.16.Final.jar",
+          "sha1": "3cf32390f1b80af890ac44aa0698c2ff58c2a4d7",
+          "size": 46877
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-transport-rxtx:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-rxtx/4.2.16.Final/netty-transport-rxtx-4.2.16.Final.jar",
+          "sha1": "9c2a92b1a066a73f958f4584972a142bd4e54dbc",
+          "size": 18607
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-transport-sctp:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-sctp/4.2.16.Final/netty-transport-sctp-4.2.16.Final.jar",
+          "sha1": "72bb9808fddd75854c23d7b165bec6b6e2fa3010",
+          "size": 53103
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-transport-udt:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-udt/4.2.16.Final/netty-transport-udt-4.2.16.Final.jar",
+          "sha1": "dfa9958dd9fdbfee45622475b017835122457e37",
+          "size": 33074
+        }
+      }
+    },
+    {
+      "name": "io.netty:netty-transport:4.2.16.Final",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport/4.2.16.Final/netty-transport-4.2.16.Final.jar",
+          "sha1": "ae87a3bec51d503475a19fbd718bf777f2fc06c6",
+          "size": 549855
+        }
+      }
+    },
+    {
+      "name": "it.unimi.dsi:fastutil:8.5.18",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/it/unimi/dsi/fastutil/8.5.18/fastutil-8.5.18.jar",
+          "sha1": "a6cff377eecc19c2037bf31568a6d7106b50ba1f",
+          "size": 23965563
+        }
+      }
+    },
+    {
+      "name": "jakarta.activation:jakarta.activation-api:2.1.4",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/jakarta/activation/jakarta.activation-api/2.1.4/jakarta.activation-api-2.1.4.jar",
+          "sha1": "9e5c2a0d75dde71a0bedc4dbdbe47b78a5dc50f8",
+          "size": 67380
+        }
+      }
+    },
+    {
+      "name": "jakarta.annotation:jakarta.annotation-api:3.0.0",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/jakarta/annotation/jakarta.annotation-api/3.0.0/jakarta.annotation-api-3.0.0.jar",
+          "sha1": "54f928fadec906a99d558536756d171917b9d936",
+          "size": 26378
+        }
+      }
+    },
+    {
+      "name": "jakarta.inject:jakarta.inject-api:2.0.1",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar",
+          "sha1": "4c28afe1991a941d7702fe1362c365f0a8641d1e",
+          "size": 10681
+        }
+      }
+    },
+    {
+      "name": "jakarta.xml.bind:jakarta.xml.bind-api:4.0.5",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/jakarta/xml/bind/jakarta.xml.bind-api/4.0.5/jakarta.xml.bind-api-4.0.5.jar",
+          "sha1": "161811f36cad3c65991502e80317f2f6703361df",
+          "size": 131219
+        }
+      }
+    },
+    {
+      "name": "jakarta.xml.soap:jakarta.xml.soap-api:3.0.2",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/jakarta/xml/soap/jakarta.xml.soap-api/3.0.2/jakarta.xml.soap-api-3.0.2.jar",
+          "sha1": "0445830286faf84fe40a3f47ccd7537d69cd58c4",
+          "size": 38035
+        }
+      }
+    },
+    {
+      "name": "jakarta.xml.ws:jakarta.xml.ws-api:4.0.3",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/jakarta/xml/ws/jakarta.xml.ws-api/4.0.3/jakarta.xml.ws-api-4.0.3.jar",
+          "sha1": "30b8a7abd7b3958461d8256db31816dd2ae6eb85",
+          "size": 77638
+        }
+      }
+    },
+    {
+      "name": "java3d:vecmath:1.5.2",
+      "downloads": {
+        "artifact": {
+          "url": "https://libraries.minecraft.net/java3d/vecmath/1.5.2/vecmath-1.5.2.jar",
+          "sha1": "79846ba34cbd89e2422d74d53752f993dcc2ccaf",
+          "size": 318956
+        }
+      }
+    },
+    {
+      "name": "lzma:lzma:0.0.1",
+      "downloads": {
+        "artifact": {
+          "url": "https://libraries.minecraft.net/lzma/lzma/0.0.1/lzma-0.0.1.jar",
+          "sha1": "521616dc7487b42bef0e803bd2fa3faf668101d7",
+          "size": 5762
+        }
+      }
+    },
+    {
+      "name": "net.java.dev.jna:jna-platform:5.19.1",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/net/java/dev/jna/jna-platform/5.19.1/jna-platform-5.19.1.jar",
+          "sha1": "d1e54d9231da5ca3fa730d52960deaa555475468",
+          "size": 1416385
+        }
+      }
+    },
+    {
+      "name": "net.java.dev.jna:jna:5.19.1",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/net/java/dev/jna/jna/5.19.1/jna-5.19.1.jar",
+          "sha1": "ca303052cd617c1af2e2c8d344c98a706fb63143",
+          "size": 1950853
+        }
+      }
+    },
+    {
+      "name": "net.java.jinput:jinput:2.0.10",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/net/java/jinput/jinput/2.0.10/jinput-2.0.10.jar",
+          "sha1": "d0a9613a26328720f8055d7b9921e1e5fa6db557",
+          "size": 205492
+        }
+      }
+    },
+    {
+      "name": "net.sf.jopt-simple:jopt-simple:5.0.4",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar",
+          "sha1": "4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c",
+          "size": 78146
+        }
+      }
+    },
+    {
+      "name": "net.sf.trove4j:core:3.1.0",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/net/sf/trove4j/core/3.1.0/core-3.1.0.jar",
+          "sha1": "5fd0207b685536b29dd65c86f4b3bf89befb885c",
+          "size": 2560395
+        }
+      }
+    },
+    {
+      "name": "net.sf.trove4j:experimental:3.1.0",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/net/sf/trove4j/experimental/3.1.0/experimental-3.1.0.jar",
+          "sha1": "7ae04bc42178c53a30d602d0bbd77571cef4ceac",
+          "size": 83341
+        }
+      }
+    },
+    {
+      "name": "org.apache.commons:commons-compress:1.28.0",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.28.0/commons-compress-1.28.0.jar",
+          "sha1": "e482f2c7a88dac3c497e96aa420b6a769f59c8d7",
+          "size": 1117221
+        }
+      }
+    },
+    {
+      "name": "org.apache.commons:commons-lang3:3.20.0",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.20.0/commons-lang3-3.20.0.jar",
+          "sha1": "65897b3e5731220962e659e001904af3c3cbeba9",
+          "size": 713862
+        }
+      }
+    },
+    {
+      "name": "org.apache.commons:commons-text:1.15.0",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-text/1.15.0/commons-text-1.15.0.jar",
+          "sha1": "9899093aa40f0199d6c39b131b8f087cdb37e399",
+          "size": 264873
+        }
+      }
+    },
+    {
+      "name": "org.apache.httpcomponents.client5:httpclient5:5.6.1",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/apache/httpcomponents/client5/httpclient5/5.6.1/httpclient5-5.6.1.jar",
+          "sha1": "b418ba210ace28adf920f1decf64d673953d07cf",
+          "size": 1054142
+        }
+      }
+    },
+    {
+      "name": "org.apache.httpcomponents.core5:httpcore5-h2:5.4.3",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5-h2/5.4.3/httpcore5-h2-5.4.3.jar",
+          "sha1": "33bcd37d645539d27c65e17420843fd7f6c0ebf4",
+          "size": 263675
+        }
+      }
+    },
+    {
+      "name": "org.apache.httpcomponents.core5:httpcore5:5.4.3",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5/5.4.3/httpcore5-5.4.3.jar",
+          "sha1": "32a0699fbcb103f5621c00983ee8f5aac080e4a6",
+          "size": 955121
+        }
+      }
+    },
+    {
+      "name": "org.apache.httpcomponents:httpclient:4.5.14",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpclient/4.5.14/httpclient-4.5.14.jar",
+          "sha1": "1194890e6f56ec29177673f2f12d0b8e627dec98",
+          "size": 785639
+        }
+      }
+    },
+    {
+      "name": "org.apache.httpcomponents:httpcore:4.4.16",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore/4.4.16/httpcore-4.4.16.jar",
+          "sha1": "51cf043c87253c9f58b539c9f7e44c8894223850",
+          "size": 327891
+        }
+      }
+    },
+    {
+      "name": "org.apache.logging.log4j:log4j-api:2.26.0",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-api/2.26.0/log4j-api-2.26.0.jar",
+          "sha1": "ad52af0ecf054a7e3f275a2e180ee06d9c490951",
+          "size": 351126
+        }
+      }
+    },
+    {
+      "name": "org.apache.logging.log4j:log4j-core:2.26.0",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-core/2.26.0/log4j-core-2.26.0.jar",
+          "sha1": "d267ca60b27ddb075e0b4e75e7875859717bf85f",
+          "size": 2015101
+        }
+      }
+    },
+    {
+      "name": "org.apache.logging.log4j:log4j-slf4j2-impl:2.26.0",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-slf4j2-impl/2.26.0/log4j-slf4j2-impl-2.26.0.jar",
+          "sha1": "668c0f0e813d83f00a7182533aa658ec7e7a0a0d",
+          "size": 30211
+        }
+      }
+    },
+    {
+      "name": "org.apache.maven:maven-artifact:3.9.16",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/3.9.16/maven-artifact-3.9.16.jar",
+          "sha1": "1176c6579a8a68508c3479ef72d514e71c98ddca",
+          "size": 58857
+        }
+      }
+    },
+    {
+      "name": "org.codehaus.plexus:plexus-utils:3.6.1",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.6.1/plexus-utils-3.6.1.jar",
+          "sha1": "9dce1b9c69b197f453223e45a2cb9fa0cd48b424",
+          "size": 272101
+        }
+      }
+    },
+    {
+      "name": "org.eclipse.angus:angus-activation:2.0.3",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/eclipse/angus/angus-activation/2.0.3/angus-activation-2.0.3.jar",
+          "sha1": "7f80607ea5014fef0b1779e6c33d63a88a45a563",
+          "size": 26729
+        }
+      }
+    },
+    {
+      "name": "org.glassfish.corba:glassfish-corba-omgapi:5.0.2",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/glassfish/corba/glassfish-corba-omgapi/5.0.2/glassfish-corba-omgapi-5.0.2.jar",
+          "sha1": "5707c4c83d8ec7cf417ef2708fa539ff9204a1f4",
+          "size": 1411404
+        }
+      }
+    },
+    {
+      "name": "org.glassfish.jaxb:jaxb-core:4.0.9",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/glassfish/jaxb/jaxb-core/4.0.9/jaxb-core-4.0.9.jar",
+          "sha1": "3f32ec949d109d666fa30994223d1c25a47b105f",
+          "size": 139417
+        }
+      }
+    },
+    {
+      "name": "org.glassfish.jaxb:jaxb-runtime:4.0.9",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/glassfish/jaxb/jaxb-runtime/4.0.9/jaxb-runtime-4.0.9.jar",
+          "sha1": "500c199572538675d2819c938fbafe34935d8d6b",
+          "size": 922445
+        }
+      }
+    },
+    {
+      "name": "org.glassfish.jaxb:txw2:4.0.9",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/glassfish/jaxb/txw2/4.0.9/txw2-4.0.9.jar",
+          "sha1": "70325ebdebca3e7aae1dfa395fd41fc25d8a6f4e",
+          "size": 73276
+        }
+      }
+    },
+    {
+      "name": "org.javassist:javassist:3.32.0-GA",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/javassist/javassist/3.32.0-GA/javassist-3.32.0-GA.jar",
+          "sha1": "b408b56e952eadb5b30f29b197856b23a35766a0",
+          "size": 771960
+        }
+      }
+    },
+    {
+      "name": "org.jctools:jctools-core:4.0.6",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/jctools/jctools-core/4.0.6/jctools-core-4.0.6.jar",
+          "sha1": "2467452e7631e485b062d5d507ff73cdb04e3f11",
+          "size": 499875
+        }
+      }
+    },
+    {
+      "name": "org.jline:jline:4.1.3",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/jline/jline/4.1.3/jline-4.1.3.jar",
+          "sha1": "82988d8680e9f2360c7a876273279026a50b5834",
+          "size": 1635198
+        }
+      }
+    },
+    {
+      "name": "org.joml:joml:1.10.9",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/joml/joml/1.10.9/joml-1.10.9.jar",
+          "sha1": "438e036486bad66b189bff385dd07dea4f74a146",
+          "size": 814581
+        }
+      }
+    },
+    {
+      "name": "org.jspecify:jspecify:1.0.0",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar",
+          "sha1": "7425a601c1c7ec76645a78d22b8c6a627edee507",
+          "size": 3819
+        }
+      }
+    },
+    {
+      "name": "org.openjdk.nashorn:nashorn-core:15.7",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/openjdk/nashorn/nashorn-core/15.7/nashorn-core-15.7.jar",
+          "sha1": "f959627b97cb21316906d3634fecf4ec04016bcd",
+          "size": 2139093
+        }
+      }
+    },
+    {
+      "name": "org.ow2.asm:asm-analysis:9.10.1",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+          "sha1": "8d49f14d51f632cb1d87c88d1ceaf50db0d8af1b",
+          "size": 35140
+        }
+      }
+    },
+    {
+      "name": "org.ow2.asm:asm-commons:9.10.1",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+          "sha1": "4229e4c55fd8e01c23f9fe9884075cc628aacc50",
+          "size": 74840
+        }
+      }
+    },
+    {
+      "name": "org.ow2.asm:asm-deprecated:7.1",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-deprecated/7.1/asm-deprecated-7.1.jar",
+          "sha1": "004ad3a41a931f2ef0aa8f8dc5d7c82090d744c1",
+          "size": 9152
+        }
+      }
+    },
+    {
+      "name": "org.ow2.asm:asm-tree:9.10.1",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+          "sha1": "e244332a17564c1d1572449399a842de35881be2",
+          "size": 51958
+        }
+      }
+    },
+    {
+      "name": "org.ow2.asm:asm-util:9.10.1",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+          "sha1": "7bb9d450e8d4cbf9f9e04096c44bbfe7fba80b15",
+          "size": 95628
+        }
+      }
+    },
+    {
+      "name": "org.ow2.asm:asm:9.10.1",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+          "sha1": "ada2141c0cc52ee8f5c48cd5fa4ce0e794f22236",
+          "size": 126151
+        }
+      }
+    },
+    {
+      "name": "org.slf4j:slf4j-api:2.0.20",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.20/slf4j-api-2.0.20.jar",
+          "sha1": "7fea9d92ba67e9b3c8f03515fb202b86a1fe44f6",
+          "size": 70255
+        }
+      }
+    },
+    {
+      "name": "org.tukaani:xz:1.12",
+      "downloads": {
+        "artifact": {
+          "url": "https://repo.maven.apache.org/maven2/org/tukaani/xz/1.12/xz-1.12.jar",
+          "sha1": "bb9703ba3753ab8665f65e6a25b3ddc7b09b1caf",
+          "size": 168792
+        }
+      }
+    },
+    {
+      "name": "top.outlands:foundation:0.22.2",
+      "downloads": {
+        "artifact": {
+          "url": "https://maven.cleanroommc.com/top/outlands/foundation/0.22.2/foundation-0.22.2.jar",
+          "sha1": "8a019e945e97d800d9ed23a598034eb3cbf480cc",
+          "size": 59266
+        }
+      }
+    },
+    {
+      "name": "zone.rong:imaginebreaker:3.2",
+      "downloads": {
+        "artifact": {
+          "url": "https://maven.cleanroommc.com/zone/rong/imaginebreaker/3.2/imaginebreaker-3.2.jar",
+          "sha1": "62f6cebd08993947749c86ea30b319b60bc0992c",
+          "size": 35799
+        }
+      }
+    },
+    {
+      "name": "com.ibm.icu:icu4j-core-mojang:999999.0-empty",
+      "MMC-hint": "local"
+    },
+    {
+      "name": "com.mojang:patchy:999999.0-empty",
+      "MMC-hint": "local"
+    },
+    {
+      "name": "net.java.dev.jna:platform:999999.0-empty",
+      "MMC-hint": "local"
+    },
+    {
+      "name": "net.java.jutils:jutils:999999.0-empty",
+      "MMC-hint": "local"
+    },
+    {
+      "name": "org.lwjgl.lwjgl:lwjgl:999999.0-empty",
+      "MMC-hint": "local"
+    },
+    {
+      "name": "org.lwjgl.lwjgl:lwjgl-platform:999999.0-empty",
+      "MMC-hint": "local"
+    },
+    {
+      "name": "org.lwjgl.lwjgl:lwjgl_util:999999.0-empty",
+      "MMC-hint": "local"
+    },
+    {
+      "name": "oshi-project:oshi-core:999999.0-empty",
+      "MMC-hint": "local"
+    }
+  ]
 }

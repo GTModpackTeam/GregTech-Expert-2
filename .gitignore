@@ -26,6 +26,7 @@ overrides/scripts/recipes.zs
 
 **/.idea/
 **/.idea_modules/
+__pycache__
 
 !overrides/config/jei/jei.cfg
 !overrides/config/JustEnoughCalculation/main.cfg

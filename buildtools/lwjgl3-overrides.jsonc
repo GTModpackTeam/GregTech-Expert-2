@@ -14,7 +14,7 @@
   "add": [
     { // Fugue
       "projectID": 1005815,
-      "fileID": 8629748,
+      "fileID": 9216207,
       "required": true
     },
     { // Scalar Legacy
@@ -30,7 +30,7 @@
       "projectID": 242818,
       "with": {
         "projectID": 1328922,
-        "fileID": 8553938
+        "fileID": 9293424
       }
     },
     { // ModernSplash -> ModernSplash LWJGL3 version
