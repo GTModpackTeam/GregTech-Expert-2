@@ -7,5 +7,52 @@
   "schedule": [
     "every weekend"
   ],
-  "automerge": false
+  "automerge": false,
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "Track CurseForge mod file versions in manifest.json (depName = projectID, currentValue = fileID)",
+      "managerFilePatterns": [
+        "/^manifest\\.json$/"
+      ],
+      "matchStrings": [
+        "\"projectID\":\\s*(?<depName>\\d+),\\s*\"fileID\":\\s*(?<currentValue>\\d+)"
+      ],
+      "datasourceTemplate": "custom.curseforge",
+      "versioningTemplate": "loose"
+    }
+  ],
+  "customDatasources": {
+    "curseforge": {
+      "defaultRegistryUrlTemplate": "https://api.curse.tools/v1/mods/{{packageName}}",
+      "format": "json",
+      "transformTemplates": [
+        "{\"releases\": [$map($filter(data.latestFilesIndexes, function($f) { $string($f.gameVersion) = \"1.12.2\" }), function($f) { {\"version\": $string($f.fileId), \"sourceUrl\": \"https://www.curseforge.com/minecraft/mc-mods/\" & data.slug, \"changelogUrl\": \"https://www.curseforge.com/minecraft/mc-mods/\" & data.slug & \"/files/\" & $string($f.fileId)} })]}"
+      ]
+    }
+  },
+  "packageRules": [
+    {
+      "description": "fileID values are not semver; disable the default major-increment guard (500)",
+      "matchDatasources": [
+        "custom.curseforge"
+      ],
+      "maxMajorIncrement": 0
+    },
+    {
+      "description": "visibleraygenerator has no Minecraft 1.12.2 files on CurseForge",
+      "matchDepNames": [
+        "265851"
+      ],
+      "enabled": false
+    },
+    {
+      "description": "Bundle all CurseForge mod updates into a single PR",
+      "matchDatasources": [
+        "custom.curseforge"
+      ],
+      "groupName": "CurseForge mods",
+      "groupSlug": "curseforge-mods"
+    }
+  ]
 }
