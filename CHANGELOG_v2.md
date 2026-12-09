@@ -36,6 +36,7 @@
 - JourneyMap (5.7.1p3 -> 6.0.12)
 - Lazy AE2 Patch (1.1.0 -> 1.2.2)
 - LemonSkin (3.1.0 -> 4.0.0)
+- MixinBooter (10.7 -> 12.7)
 - ModularUI (3.1.4 -> 3.1.6)
 - Mouse Tweaks Unofficial (3.1.5 -> 3.2.1)
 - RandomComplement (1.8.8 -> 1.9.12)
