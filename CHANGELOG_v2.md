@@ -47,6 +47,7 @@
 - The One Probe Community Edition (1.3.7-fix1 -> 1.4.1)
 - TopAllDependents (1.4 -> 1.7)
 - Universal Tweaks (1.19.1 -> 1.21.0)
+- UntranslatedItems: AlsoFluids (1.8.0 -> 1.9.0)
 - VintageDisplay (1.6 -> 1.7)
 
 * * *
