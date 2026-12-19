@@ -6,8 +6,7 @@
     873867, // Red Core
     910715, // Alfheim Lighting Engine
     624967, // RenderLib
-    409087, // Entity Culling
-    408853  // Particle Culling
+    409087  // Entity Culling
   ],
 
   // Mods to add for LWJGL3 build
