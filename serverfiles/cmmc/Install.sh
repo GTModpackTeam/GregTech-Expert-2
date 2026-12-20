@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/usr/bin/env sh
 
 # Read the settings.
 . ./settings.sh
@@ -11,10 +11,12 @@ download_installer() {
 }
 
 install_files() {
-    java -jar ${INSTALL_JAR} --installServer > /dev/null 2>&1
+    java -jar ${INSTALL_JAR} server > /dev/null 2>&1
 }
 
 download_installer
 echo "Installing Cleanroom and required jars."
 install_files
+rm -f ./run.sh
+rm -f ./user_jvm_args.txt
 echo "Done!"

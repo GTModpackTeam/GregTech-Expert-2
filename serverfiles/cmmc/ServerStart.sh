@@ -1,11 +1,11 @@
-#!/bin/sh
+#!/usr/bin/env sh
 
 # Read the settings.
 . ./settings.sh
 
 # Start the server.
 start_server() {
-    java -server -Xms${MIN_RAM} -Xmx${MAX_RAM} ${JAVA_PARAMETERS} -jar ${SERVER_JAR} nogui
+    java -server -Xms${MIN_RAM} -Xmx${MAX_RAM} ${JAVA_PARAMETERS} @libraries/com/cleanroommc/cleanroom/${CLEANROOM_VERSION}/unix_args.txt nogui "$@"
 }
 
 echo "Starting GregTech Expert Server (Cleanroom for Java 25-26)..."

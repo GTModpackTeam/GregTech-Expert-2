@@ -1,7 +1,6 @@
 REM Don't edit these values unless you know what you are doing.
 set CLEANROOM_VERSION=CLEANROOMVERSION
 set INSTALL_JAR=cleanroom-%CLEANROOM_VERSION%-installer.jar
-set SERVER_JAR=cleanroom-%CLEANROOM_VERSION%.jar
 
 REM You can edit these values if you wish.
 set MIN_RAM=4096M

@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "name": "Cleanroom",
   "uid": "net.minecraftforge",
-  "version": "0.7.19-alpha",
+  "version": "0.7.21-alpha",
   "requires": [
     {
       "uid": "net.minecraft",
@@ -46,12 +46,12 @@
       }
     },
     {
-      "name": "com.cleanroommc:cleanroom:0.7.19-alpha:universal",
+      "name": "com.cleanroommc:cleanroom:0.7.21-alpha:universal",
       "downloads": {
         "artifact": {
-          "url": "https://maven.cleanroommc.com/com/cleanroommc/cleanroom/0.7.19-alpha/cleanroom-0.7.19-alpha-universal.jar",
-          "sha1": "7cd92fae9f4317eb9e06f8a97fbf7db4eccb5ac1",
-          "size": 12821282
+          "url": "https://maven.cleanroommc.com/com/cleanroommc/cleanroom/0.7.21-alpha/cleanroom-0.7.21-alpha-universal.jar",
+          "sha1": "899a890819a400194ad56d754b6b4ea2e6782856",
+          "size": 12821441
         }
       }
     },

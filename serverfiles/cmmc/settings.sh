@@ -1,7 +1,6 @@
 # Don't edit these values unless you know what you are doing.
 export CLEANROOM_VERSION="CLEANROOMVERSION"
 export INSTALL_JAR="cleanroom-${CLEANROOM_VERSION}-installer.jar"
-export SERVER_JAR="cleanroom-${CLEANROOM_VERSION}.jar"
 
 # You can edit these values if you wish.
 export MIN_RAM="4096M"

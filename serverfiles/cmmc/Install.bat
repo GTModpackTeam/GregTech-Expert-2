@@ -9,6 +9,8 @@ if not exist "%INSTALL_JAR%" (
 
 :install_files
 echo Installing Cleanroom and required jars.
-java -jar %INSTALL_JAR% --installServer > NUL 2>&1
+java -jar %INSTALL_JAR% server > NUL 2>&1
+rm /f /q ./run.bat
+rm /f /q ./user_jvm_args.txt
 echo Done!
 exit /B
