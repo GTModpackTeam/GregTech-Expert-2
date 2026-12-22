@@ -1,0 +1,18 @@
+// side: client
+
+mods.jei.ingredient.hide(item('nae2:material', 1))
+mods.jei.ingredient.hide(item('nae2:material', 2))
+mods.jei.ingredient.hide(item('nae2:material', 3))
+mods.jei.ingredient.hide(item('nae2:material', 4))
+mods.jei.ingredient.hide(item('nae2:material', 5))
+mods.jei.ingredient.hide(item('nae2:material', 6))
+mods.jei.ingredient.hide(item('nae2:material', 7))
+mods.jei.ingredient.hide(item('nae2:material', 8))
+mods.jei.ingredient.hide(item('nae2:storage_cell_256k'))
+mods.jei.ingredient.hide(item('nae2:storage_cell_1024k'))
+mods.jei.ingredient.hide(item('nae2:storage_cell_4096k'))
+mods.jei.ingredient.hide(item('nae2:storage_cell_16384k'))
+mods.jei.ingredient.hide(item('nae2:storage_cell_fluid_256k'))
+mods.jei.ingredient.hide(item('nae2:storage_cell_fluid_1024k'))
+mods.jei.ingredient.hide(item('nae2:storage_cell_fluid_4096k'))
+mods.jei.ingredient.hide(item('nae2:storage_cell_fluid_16384k'))
