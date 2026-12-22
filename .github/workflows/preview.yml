@@ -129,7 +129,7 @@ jobs:
             rm -vf .minecraft/mods/oauth-*
             rm -vf .minecraft/mods/UntranslatedItems-*
             mv -vf .minecraft/* ./
-            zip -r artifacts/${{ env.NAME }}-${{ env.JAVA8_SERVER }}.zip PleaseRead.txt log4j2_112-116.xml Install.* ServerStart.* settings.* config/ local/ mods/ resources/ scripts/
+            zip -r artifacts/${{ env.NAME }}-${{ env.JAVA8_SERVER }}.zip PleaseRead.txt log4j2_112-116.xml Install.* ServerStart.* settings.* config/ local/ mods/ resources/ groovy/
           fi
 
       - name: Upload Artifacts

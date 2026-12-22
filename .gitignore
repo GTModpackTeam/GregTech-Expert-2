@@ -18,8 +18,6 @@ overrides/config/AdvancedBackups-client.properties
 overrides/mods/memory_repo
 overrides/mods/1.12.2
 
-overrides/scripts/recipes.zs
-
 *iml
 /lib/
 /overrides/groovy/sideOnlyGenerated.json
