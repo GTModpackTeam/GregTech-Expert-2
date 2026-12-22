@@ -1,7 +1,7 @@
 import static post.classes.Common.*
 
 itemsOf('opencomputers').each { stack ->
-    def path = stack.item.registryName.path
+    def path = stack.item.getRegistryName()?.getPath()
     // Keep these items; remove everything else added by OpenComputers
     if (!(
         stack.displayName.contains('Grog') ||

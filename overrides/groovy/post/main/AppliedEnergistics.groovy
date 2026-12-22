@@ -2,6 +2,10 @@ import static post.classes.Common.*
 
 
 itemsOf('appliedenergistics2').each { stack ->
+    // Skip item blocks: asking for their display name can force class loading of
+    // client-only tooltip code (e.g. bdlib's ItemBlockKeepData/ItemBlockTooltip),
+    // which aborts this whole script on a dedicated server. Paint Ball is an item.
+    if (stack.item instanceof net.minecraft.item.ItemBlock) return
     if (stack.displayName.contains('Paint Ball')) {
         mods.minecraft.crafting.removeByOutput(stack)
     }
