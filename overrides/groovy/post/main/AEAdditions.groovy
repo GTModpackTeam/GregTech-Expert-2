@@ -1,11 +1,3 @@
-import static post.classes.Common.*
-
-itemsOf('aeadditions').each { stack ->
-    if (stack.displayName.contains('ME Fluid Pattern')) {
-        mods.jei.ingredient.hide(stack)
-    }
-}
-
 ////////////////////////////////////////
 // Items
 ////////////////////////////////////////
@@ -21,11 +13,9 @@ mods.minecraft.crafting.shapedBuilder()
     .register()
 
 // Wireless Universal Terminal
-mods.jei.ingredient.hide(item('aeadditions:terminal.universal.wireless'))
 
 // Wireless Fluid Terminal
 mods.minecraft.crafting.removeByOutput(item('aeadditions:terminal.fluid.wireless'))
-mods.jei.ingredient.hide(item('aeadditions:terminal.fluid.wireless'))
 
 // 256k Storage Component
 mods.minecraft.crafting.removeByOutput(item('aeadditions:storage.component'))
@@ -214,11 +204,9 @@ assembler.recipeBuilder()
 ////////////////////////////////////////
 // Certus Quartz Tank
 mods.minecraft.crafting.removeByOutput(item('aeadditions:certustank'))
-mods.jei.ingredient.hide(item('aeadditions:certustank'))
 
 // Gas Interface
 mods.minecraft.crafting.removeByOutput(item('aeadditions:gas_interface'))
-mods.jei.ingredient.hide(item('aeadditions:gas_interface'))
 
 // ME Drive Fixture
 mods.minecraft.crafting.shapedBuilder()
@@ -242,7 +230,6 @@ mods.minecraft.crafting.shapedBuilder()
     .register()
 
 // Fluid Interface
-mods.jei.ingredient.hide(item('aeadditions:part.base', 2))
 
 // ME Ore Dictionary Export Bus
 mods.minecraft.crafting.removeByOutput(item('aeadditions:part.base', 3))

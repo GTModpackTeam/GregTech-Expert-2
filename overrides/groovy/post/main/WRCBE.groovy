@@ -4,7 +4,6 @@
 // Obsidian Stick
 mods.minecraft.ore_dict.remove('obsidianRod', item('wrcbe:material', 0))
 mods.minecraft.crafting.removeByOutput(item('wrcbe:material', 0))
-mods.jei.ingredient.hide(item('wrcbe:material', 0))
 
 // Stone Bowl
 mods.minecraft.crafting.removeByOutput(item('wrcbe:material', 1))
@@ -118,7 +117,6 @@ assembler.recipeBuilder()
 
 // REP
 mods.minecraft.crafting.removeByOutput(item('wrcbe:rep'))
-mods.jei.ingredient.hide(item('wrcbe:rep'))
 
 // Private Sniffer
 mods.minecraft.crafting.removeByOutput(item('wrcbe:p_sniffer'))

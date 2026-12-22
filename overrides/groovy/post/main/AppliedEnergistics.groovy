@@ -1,15 +1,9 @@
 import static post.classes.Common.*
 
-mods.jei.category.hideCategory('appliedenergistics2.grinder')
-mods.jei.category.hideCategory('appliedenergistics2.inscriber')
 
 itemsOf('appliedenergistics2').each { stack ->
-    if (stack.displayName.contains('Cable Facade')) {
-        mods.jei.ingredient.hide(stack)
-    }
     if (stack.displayName.contains('Paint Ball')) {
         mods.minecraft.crafting.removeByOutput(stack)
-        mods.jei.ingredient.hide(stack)
     }
 }
 
@@ -18,32 +12,25 @@ itemsOf('appliedenergistics2').each { stack ->
 ////////////////////////////////////////
 // Certus Quartz Dust
 mods.minecraft.ore_dict.remove('dustCertusQuartz', item('appliedenergistics2:material', 2))
-mods.jei.ingredient.hide(item('appliedenergistics2:material', 2))
 
 // Nether Quartz Dust
 mods.minecraft.ore_dict.remove('dustNetherQuartz', item('appliedenergistics2:material', 3))
 mods.minecraft.ore_dict.remove('dustQuartz', item('appliedenergistics2:material', 3))
-mods.jei.ingredient.hide(item('appliedenergistics2:material', 3))
 
 // Fluix Dust
 mods.minecraft.ore_dict.remove('dustFluix', item('appliedenergistics2:material', 8))
-mods.jei.ingredient.hide(item('appliedenergistics2:material', 8))
 
 // Ender Dust
 mods.minecraft.ore_dict.remove('dustEnder', item('appliedenergistics2:material', 46))
 mods.minecraft.ore_dict.remove('dustEnderPearl', item('appliedenergistics2:material', 46))
-mods.jei.ingredient.hide(item('appliedenergistics2:material', 46))
 
 // Iron Dust
 mods.minecraft.ore_dict.remove('dustIron', item('appliedenergistics2:material', 49))
-mods.jei.ingredient.hide(item('appliedenergistics2:material', 49))
 
 // Gold Dust
 mods.minecraft.ore_dict.remove('dustGold', item('appliedenergistics2:material', 51))
-mods.jei.ingredient.hide(item('appliedenergistics2:material', 51))
 
 // Wooden Gear
-mods.jei.ingredient.hide(item('appliedenergistics2:material', 40))
 mods.minecraft.ore_dict.remove('gearWood', item('appliedenergistics2:material', 40))
 
 // Network Tool
@@ -96,7 +83,6 @@ assembler.recipeBuilder()
     .buildAndRegister()
 
 // Creative Storage Cell
-mods.jei.ingredient.hide(item('appliedenergistics2:creative_storage_cell'))
 
 // 1k Storage Component
 mods.minecraft.crafting.removeByOutput(item('appliedenergistics2:material', 35))
@@ -386,7 +372,6 @@ mods.minecraft.crafting.shapedBuilder()
 
 // Color Applicator
 mods.minecraft.crafting.removeByOutput(item('appliedenergistics2:color_applicator'))
-mods.jei.ingredient.hide(item('appliedenergistics2:color_applicator'))
 
 // Wireless Terminal
 mods.minecraft.crafting.removeByOutput(item('appliedenergistics2:wireless_terminal'))
@@ -720,7 +705,6 @@ mods.minecraft.crafting.shapedBuilder()
     .register()
 
 // Certus Quartz Crystal
-mods.jei.ingredient.hide(item('appliedenergistics2:material'))
 
 ////////////////////////////////////////
 // Blocks
@@ -894,7 +878,6 @@ mods.minecraft.crafting.shapelessBuilder()
 
 // Charger
 mods.minecraft.crafting.removeByOutput(item('appliedenergistics2:charger'))
-mods.jei.ingredient.hide(item('appliedenergistics2:charger'))
 
 // Security Terminal
 mods.minecraft.crafting.removeByOutput(item('appliedenergistics2:security_station'))

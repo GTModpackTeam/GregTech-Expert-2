@@ -3,15 +3,12 @@
 ////////////////////////////////////////
 // Fluid Pattern Encoder
 mods.minecraft.crafting.removeByOutput(item('ae2fc:fluid_pattern_encoder'))
-mods.jei.ingredient.hide(item('ae2fc:fluid_pattern_encoder'))
 
 // Ingredient Buffer
 mods.minecraft.crafting.removeByOutput(item('ae2fc:ingredient_buffer'))
-mods.jei.ingredient.hide(item('ae2fc:ingredient_buffer'))
 
 // Large Ingredient Buffer
 mods.minecraft.crafting.removeByOutput(item('ae2fc:large_ingredient_buffer'))
-mods.jei.ingredient.hide(item('ae2fc:large_ingredient_buffer'))
 
 // ME Fluid Assembler
 mods.minecraft.crafting.removeByOutput(item('ae2fc:fluid_assembler'))

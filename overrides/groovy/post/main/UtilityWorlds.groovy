@@ -2,7 +2,6 @@
 // Blocks
 ////////////////////////////////////////
 // Mining Portal
-mods.jei.ingredient.hide(item('utilityworlds:portal_mining'))
 
 // Void Portal
 mods.minecraft.crafting.shapelessBuilder()

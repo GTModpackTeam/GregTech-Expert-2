@@ -4,10 +4,8 @@ if (!isLoaded('fluxnetworks')) return
 // Items
 ////////////////////////////////////////
 // Flux
-mods.jei.ingredient.hide(item('fluxnetworks:flux'))
 
 // Flux Core
-mods.jei.ingredient.hide(item('fluxnetworks:fluxcore'))
 
 // Flux Configurator
 mods.minecraft.crafting.removeByOutput(item('fluxnetworks:fluxconfigurator'))
@@ -24,7 +22,6 @@ mods.minecraft.crafting.shapedBuilder()
 // Blocks
 ////////////////////////////////////////
 // Flux Block
-mods.jei.ingredient.hide(item('fluxnetworks:fluxblock'))
 
 // Flux Plug
 mods.minecraft.crafting.removeByOutput(item('fluxnetworks:fluxplug'))
@@ -73,10 +70,7 @@ assembler.recipeBuilder()
     .buildAndRegister()
 
 // Flux Storage
-mods.jei.ingredient.hide(item('fluxnetworks:fluxstorage'))
 
 // Herculean Flux Storage
-mods.jei.ingredient.hide(item('fluxnetworks:herculeanfluxstorage'))
 
 // Gargantuan Flux Storage
-mods.jei.ingredient.hide(item('fluxnetworks:gargantuanfluxstorage'))

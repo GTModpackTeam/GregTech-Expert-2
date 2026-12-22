@@ -1,7 +1,3 @@
-mods.jei.category.hideCategory('threng.agg')
-mods.jei.category.hideCategory('threng.purify')
-mods.jei.category.hideCategory('threng.etch')
-mods.jei.category.hideCategory('threng.energize')
 
 ////////////////////////////////////////
 // Items
@@ -11,60 +7,42 @@ mods.minecraft.furnace.removeByOutput(item('threng:material'))
 mods.gregtech.electricFurnace.streamRecipes().filter { recipe ->
     recipe.outputs.any { out -> out.isItemEqual(item('threng:material')) }
 }.removeAll()
-mods.jei.ingredient.hide(item('threng:material'))
 
 // Carbonic Fluix Complex
 mods.minecraft.crafting.removeByOutput(item('threng:material', 1))
-mods.jei.ingredient.hide(item('threng:material', 1))
 
 // Fluix-Plated Iron Ingot
-mods.jei.ingredient.hide(item('threng:material', 2))
 
 // Coal Dust
 mods.minecraft.ore_dict.remove('dustCoal', item('threng:material', 3))
-mods.jei.ingredient.hide(item('threng:material', 3))
 
 // Fluix Logic Unit
 mods.minecraft.crafting.removeByOutput(item('threng:material', 4))
-mods.jei.ingredient.hide(item('threng:material', 4))
 
 // Resonating Crystal
-mods.jei.ingredient.hide(item('threng:material', 5))
 
 // Massively Parallel Processor
-mods.jei.ingredient.hide(item('threng:material', 6))
 
 // Speculation Cores
-mods.jei.ingredient.hide(item('threng:material', 7))
 mods.minecraft.crafting.removeByOutput(item('threng:material', 8))
-mods.jei.ingredient.hide(item('threng:material', 8))
 mods.minecraft.crafting.removeByOutput(item('threng:material', 9))
-mods.jei.ingredient.hide(item('threng:material', 9))
 mods.minecraft.crafting.removeByOutput(item('threng:material', 10))
-mods.jei.ingredient.hide(item('threng:material', 10))
 mods.minecraft.crafting.removeByOutput(item('threng:material', 11))
-mods.jei.ingredient.hide(item('threng:material', 11))
 mods.minecraft.crafting.removeByOutput(item('threng:material', 12))
-mods.jei.ingredient.hide(item('threng:material', 12))
 mods.minecraft.crafting.removeByOutput(item('threng:material', 13))
-mods.jei.ingredient.hide(item('threng:material', 13))
 
 // Speculation Processor
-mods.jei.ingredient.hide(item('threng:material', 14))
 
 ////////////////////////////////////////
 // Blocks
 ////////////////////////////////////////
 // Fluix Aggregator
 mods.minecraft.crafting.removeByOutput(item('threng:machine'))
-mods.jei.ingredient.hide(item('threng:machine'))
 
 // Pulse Centrifuge
 mods.minecraft.crafting.removeByOutput(item('threng:machine', 1))
-mods.jei.ingredient.hide(item('threng:machine', 1))
 
 // ME Circuit Etcher
-mods.jei.ingredient.hide(item('threng:machine', 2))
 
 // Preemptive Assembly Unit
 mods.minecraft.crafting.removeByOutput(item('threng:machine', 3))
@@ -94,7 +72,6 @@ mods.minecraft.crafting.shapedBuilder()
 
 // Crystal Energizer
 mods.minecraft.crafting.removeByOutput(item('threng:machine', 5))
-mods.jei.ingredient.hide(item('threng:machine', 5))
 
 // Mass Assembler Frame
 mods.minecraft.crafting.removeByOutput(item('threng:big_assembler'))

@@ -3,17 +3,11 @@
 ////////////////////////////////////////
 // Panels
 mods.minecraft.crafting.removeByOutput(item('danknull:dank_null_panel_0'))
-mods.jei.ingredient.hide(item('danknull:dank_null_panel_0'))
 mods.minecraft.crafting.removeByOutput(item('danknull:dank_null_panel_1'))
-mods.jei.ingredient.hide(item('danknull:dank_null_panel_1'))
 mods.minecraft.crafting.removeByOutput(item('danknull:dank_null_panel_2'))
-mods.jei.ingredient.hide(item('danknull:dank_null_panel_2'))
 mods.minecraft.crafting.removeByOutput(item('danknull:dank_null_panel_3'))
-mods.jei.ingredient.hide(item('danknull:dank_null_panel_3'))
 mods.minecraft.crafting.removeByOutput(item('danknull:dank_null_panel_4'))
-mods.jei.ingredient.hide(item('danknull:dank_null_panel_4'))
 mods.minecraft.crafting.removeByOutput(item('danknull:dank_null_panel_5'))
-mods.jei.ingredient.hide(item('danknull:dank_null_panel_5'))
 
 ////////////////////////////////////////
 // Blocks
@@ -124,4 +118,3 @@ assembler.recipeBuilder()
     .buildAndRegister()
 
 // Creative
-mods.jei.ingredient.hide(item('danknull:dank_null_6'))

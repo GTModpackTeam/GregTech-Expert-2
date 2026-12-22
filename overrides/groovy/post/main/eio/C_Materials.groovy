@@ -2,13 +2,10 @@
 // Items
 ////////////////////////////////////////
 // Simple Machine Parts
-mods.jei.ingredient.hide(item('enderio:item_material', 69))
 
 // Machine Parts
-mods.jei.ingredient.hide(item('enderio:item_material', 2))
 
 // Enhanced Machine Parts
-mods.jei.ingredient.hide(item('enderio:item_material', 68))
 
 // Simple Machine Chassis
 mods.minecraft.crafting.shapedBuilder()
@@ -78,7 +75,6 @@ assembler.recipeBuilder()
     .buildAndRegister()
 
 // Photovoltaic Plate
-mods.jei.ingredient.hide(item('enderio:item_material', 3))
 
 // Conduit Binder
 electricBlastFurnace.recipeBuilder()
@@ -94,7 +90,6 @@ electricBlastFurnace.recipeBuilder()
     .buildAndRegister()
 
 // Silicon
-mods.jei.ingredient.hide(item('enderio:item_material', 5))
 // <ore:itemSilicon>.remove(<enderio:item_material:5>);
 
 // Glider Wing
@@ -118,83 +113,61 @@ mods.minecraft.crafting.shapedBuilder()
     .register()
 
 // Nutritious Stick
-mods.jei.ingredient.hide(item('enderio:item_material', 8))
 
 // Wooden Gear
-mods.jei.ingredient.hide(item('enderio:item_material', 9))
 mods.minecraft.ore_dict.remove('gearWood', item('enderio:item_material', 9))
 
 // Stone Gear
-mods.jei.ingredient.hide(item('enderio:item_material', 10))
 mods.minecraft.ore_dict.remove('gearStone', item('enderio:item_material', 10))
 
 // Infinity Bimetal Gear
-mods.jei.ingredient.hide(item('enderio:item_material', 11))
 
 // Energized Bimetal Gear
-mods.jei.ingredient.hide(item('enderio:item_material', 12))
 
 // Vibrant Bimetal Gear
-mods.jei.ingredient.hide(item('enderio:item_material', 13))
 
 // Dark Bimetal Gear
-mods.jei.ingredient.hide(item('enderio:item_material', 73))
 
 // Flour
-mods.jei.ingredient.hide(item('enderio:item_material', 21))
 mods.minecraft.ore_dict.remove('dustWheat', item('enderio:item_material', 21))
 
 // Conduit Binder Composite
-mods.jei.ingredient.hide(item('enderio:item_material', 22))
 
 // Coal Powder
-mods.jei.ingredient.hide(item('enderio:item_material', 23))
 mods.minecraft.ore_dict.remove('dustCoal', item('enderio:item_material', 23))
 
 // Iron Powder
-mods.jei.ingredient.hide(item('enderio:item_material', 24))
 mods.minecraft.ore_dict.remove('dustIron', item('enderio:item_material', 24))
 
 // Gold Powder
-mods.jei.ingredient.hide(item('enderio:item_material', 25))
 mods.minecraft.ore_dict.remove('dustGold', item('enderio:item_material', 25))
 
 // Copper Powder
-mods.jei.ingredient.hide(item('enderio:item_material', 26))
 mods.minecraft.ore_dict.remove('dustCopper', item('enderio:item_material', 26))
 
 // Tin Powder
-mods.jei.ingredient.hide(item('enderio:item_material', 27))
 mods.minecraft.ore_dict.remove('dustTin', item('enderio:item_material', 27))
 
 // Ender Pearl Powder
-mods.jei.ingredient.hide(item('enderio:item_material', 28))
 // <metaitem:nuggetEnderpearl>.remove(<enderio:item_material:28>);
 
 // Obsidian Powder
-mods.jei.ingredient.hide(item('enderio:item_material', 29))
 mods.minecraft.ore_dict.remove('dustObsidian', item('enderio:item_material', 29))
 
 // Cobalt Powder
-mods.jei.ingredient.hide(item('enderio:item_material', 31))
 mods.minecraft.ore_dict.remove('dustCobalt', item('enderio:item_material', 31))
 
 // Lapis Powder
-mods.jei.ingredient.hide(item('enderio:item_material', 32))
 mods.minecraft.ore_dict.remove('dustLapis', item('enderio:item_material', 32))
 
 // Quartz Powder
-mods.jei.ingredient.hide(item('enderio:item_material', 33))
 mods.minecraft.ore_dict.remove('dustNetherQuartz', item('enderio:item_material', 33))
 
 // Confusing Powder
-mods.jei.ingredient.hide(item('enderio:item_material', 61))
 
 // Soul Powder
-mods.jei.ingredient.hide(item('enderio:item_material', 74))
 
 // Glowstone Dust
-mods.jei.ingredient.hide(item('enderio:item_material', 76))
 
 // Grains of Prescience
 macerator.recipeBuilder()
@@ -377,34 +350,24 @@ mods.minecraft.crafting.shapedBuilder()
     .register()
 
 // Ender Fragment
-mods.jei.ingredient.hide(item('enderio:item_material', 62))
 
 // Withering Dust
-mods.jei.ingredient.hide(item('enderio:item_material', 63))
 
 // Remote Awareness Upgrade
-mods.jei.ingredient.hide(item('enderio:item_material', 64))
 
 // Cake Base
-mods.jei.ingredient.hide(item('enderio:item_material', 70))
 
 // Netherotta
-mods.jei.ingredient.hide(item('enderio:item_material', 72))
 
 // Infinity Rod
-mods.jei.ingredient.hide(item('enderio:item_material', 71))
 
 // Infinity Reagent
-mods.jei.ingredient.hide(item('enderio:item_material', 75))
 
 // Animal Token
-mods.jei.ingredient.hide(item('enderio:item_material', 78))
 
 // Monster Token
-mods.jei.ingredient.hide(item('enderio:item_material', 79))
 
 // Player Token
-mods.jei.ingredient.hide(item('enderio:item_material', 80))
 
 // Unfired Death Urn
 mods.minecraft.crafting.shapedBuilder()
@@ -494,11 +457,7 @@ macerator.recipeBuilder()
     .buildAndRegister()
 
 // Glowstone Nano-Particles
-mods.jei.ingredient.hide(item('enderio:block_holy_fog'))
-mods.jei.ingredient.hide(item('enderio:block_holier_fog'))
 
 // Owl Egg
-mods.jei.ingredient.hide(item('enderio:item_owl_egg'))
 
 // Grainy Capacitor
-mods.jei.ingredient.hide(item('enderio:item_capacitor_grainy'))

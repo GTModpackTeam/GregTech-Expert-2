@@ -1,6 +1,6 @@
 {
-    "extends": "all",
-    "rules": {
+	"extends": "all",
+	"rules": {
         "braces.ElseBlockBraces": "off",
         "braces.IfStatementBraces": "off",
         "convention.CompileStatic": "off",
@@ -14,10 +14,10 @@
         "dry.DuplicateNumberLiteral": "off",
         "dry.DuplicateStringLiteral": "off",
         "formatting.BlankLineBeforePackage": "off",
-        "formatting.Indentation": {
-            "spacesPerIndentLevel": 4,
-            "severity": "error"
-        },
+		"formatting.Indentation": {
+			"spacesPerIndentLevel": 4,
+			"severity": "error"
+		},
         "formatting.SpaceAroundMapEntryColon": {
             "characterBeforeColonRegex": "\\s",
             "characterAfterColonRegex": "\\s"
@@ -31,5 +31,5 @@
             "groupId": "post"
         },
         "unnecessary.UnnecessaryReturnKeyword": "off"
-    }
+	}
 }

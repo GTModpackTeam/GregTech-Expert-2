@@ -59,7 +59,6 @@ mods.minecraft.crafting.shapedBuilder()
     .register()
 
 // Cold Fire Igniter
-mods.jei.ingredient.hide(item('enderio:item_cold_fire_igniter'))
 
 // Coordinate Selector
 mods.minecraft.crafting.shapedBuilder()
@@ -92,7 +91,6 @@ mods.minecraft.crafting.shapedBuilder()
     .register()
 
 // Electromagnet
-mods.jei.ingredient.hide(item('enderio:item_magnet'))
 
 // Enderios
 mods.minecraft.crafting.shapedBuilder()
@@ -536,22 +534,6 @@ mods.minecraft.crafting.shapelessBuilder()
     .register()
 
 // Dark Steel Upgrade(XP) "Solars"
-mods.jei.ingredient.hide(item('enderio:item_dark_steel_upgrade', 1).withNbt(['enderio:dsu' : 'enderiomachines:solar']))
-mods.jei.ingredient.hide(
-    item('enderio:item_dark_steel_upgrade', 1).withNbt(['enderio:dsu' : 'enderiomachines:solar', 'enderio:enabled' : 1 as byte])
-)
-mods.jei.ingredient.hide(item('enderio:item_dark_steel_upgrade', 1).withNbt(['enderio:dsu' : 'enderiomachines:solar1']))
-mods.jei.ingredient.hide(
-    item('enderio:item_dark_steel_upgrade', 1).withNbt(['enderio:dsu' : 'enderiomachines:solar1', 'enderio:enabled' : 1 as byte])
-)
-mods.jei.ingredient.hide(item('enderio:item_dark_steel_upgrade', 1).withNbt(['enderio:dsu' : 'enderiomachines:solar2']))
-mods.jei.ingredient.hide(
-    item('enderio:item_dark_steel_upgrade', 1).withNbt(['enderio:dsu' : 'enderiomachines:solar2', 'enderio:enabled' : 1 as byte])
-)
-mods.jei.ingredient.hide(item('enderio:item_dark_steel_upgrade', 1).withNbt(['enderio:dsu' : 'enderiomachines:solar3']))
-mods.jei.ingredient.hide(
-    item('enderio:item_dark_steel_upgrade', 1).withNbt(['enderio:dsu' : 'enderiomachines:solar3', 'enderio:enabled' : 1 as byte])
-)
 
 // Dark Steel Upgrade "Sound Locator"
 mods.minecraft.crafting.shapelessBuilder()

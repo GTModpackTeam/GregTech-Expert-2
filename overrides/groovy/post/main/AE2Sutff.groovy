@@ -2,10 +2,8 @@
 // Blocks
 ////////////////////////////////////////
 // Crystal Growth Chamber
-mods.jei.ingredient.hide(item('ae2stuff:grower'))
 
 // Advanced Inscriber
-mods.jei.ingredient.hide(item('ae2stuff:inscriber'))
 
 // Wireless Connector
 def connectors = [

@@ -71,10 +71,8 @@ assembler.recipeBuilder()
     .buildAndRegister()
 
 // Block Detector
-mods.jei.ingredient.hide(item('enderio:block_detector_block'))
 
 // Block Detector (Silent)
-mods.jei.ingredient.hide(item('enderio:block_detector_block_silent'))
 
 // Energy Gauge
 mods.minecraft.crafting.shapedBuilder()
@@ -87,25 +85,18 @@ mods.minecraft.crafting.shapedBuilder()
     .register()
 
 // Power Monitor
-mods.jei.ingredient.hide(item('enderio:block_power_monitor'))
 
 // Graphical Power Monitor
-mods.jei.ingredient.hide(item('enderio:block_advanced_power_monitor'))
 
 // Simple Powered Furnace
-mods.jei.ingredient.hide(item('enderio:block_simple_furnace'))
 
 // Simple Alloy Smelter
-mods.jei.ingredient.hide(item('enderio:block_simple_alloy_smelter'))
 
 // Alloy Smelter
-mods.jei.ingredient.hide(item('enderio:block_alloy_smelter'))
 
 // Enhanced Alloy Smelter
-mods.jei.ingredient.hide(item('enderio:block_enhanced_alloy_smelter'))
 
 // Buffers
-mods.jei.ingredient.hide(item('enderio:block_buffer', 32767))
 
 // Enchanter
 mods.minecraft.crafting.shapedBuilder()
@@ -118,19 +109,14 @@ mods.minecraft.crafting.shapedBuilder()
     .register()
 
 // Farming Station
-mods.jei.ingredient.hide(item('enderio:block_farm_station'))
 
 // Combustion Generator
-mods.jei.ingredient.hide(item('enderio:block_combustion_generator'))
 
 // Enhanced Combustion Generator
-mods.jei.ingredient.hide(item('enderio:block_enhanced_combustion_generator'))
 
 // Simple Stirling Generator
-mods.jei.ingredient.hide(item('enderio:block_simple_stirling_generator'))
 
 // Stirling Generator
-mods.jei.ingredient.hide(item('enderio:block_stirling_generator'))
 
 // Zombie Generator
 mods.minecraft.crafting.shapedBuilder()
@@ -173,7 +159,6 @@ mods.minecraft.crafting.shapedBuilder()
     .register()
 
 // Lava Heat Exchanger
-mods.jei.ingredient.hide(item('enderio:block_lava_generator'))
 
 // Electric Light
 mods.minecraft.crafting.shapedBuilder()
@@ -306,38 +291,26 @@ mods.minecraft.crafting.shapedBuilder()
     .register()
 
 // Endervoir
-mods.jei.ingredient.hide(item('enderio:block_reservoir'))
 
 // Omnivoir
-mods.jei.ingredient.hide(item('enderio:block_omni_reservoir'))
 
 // Simple SAG Mill
-mods.jei.ingredient.hide(item('enderio:block_simple_sag_mill'))
 
 // SAG Mill
-mods.jei.ingredient.hide(item('enderio:block_sag_mill'))
 
 // Enhanced SAG Mill
-mods.jei.ingredient.hide(item('enderio:block_enhanced_sag_mill'))
 
 // Slice'N'Splice
-mods.jei.ingredient.hide(item('enderio:block_slice_and_splice'))
 
 // Photovoltaic Cells
-mods.jei.ingredient.hide(item('enderio:block_solar_panel', 32767))
 
 // Soul Binder
-mods.jei.ingredient.hide(item('enderio:block_soul_binder'))
 
 // Powered Spawner
-mods.jei.ingredient.hide(item('enderio:block_powered_spawner'))
-mods.jei.ingredient.hide(item('enderio:block_creative_spawner'))
 
 // The Vat
-mods.jei.ingredient.hide(item('enderio:block_vat'))
 
 // The Enhanced Vat
-mods.jei.ingredient.hide(item('enderio:block_enhanced_vat'))
 
 // Simple Wired Charger
 mods.minecraft.crafting.shapedBuilder()
@@ -462,7 +435,6 @@ mods.minecraft.crafting.shapedBuilder()
     .register()
 
 // The Niard
-mods.jei.ingredient.hide(item('enderio:block_niard'))
 
 // Travel Anchor
 mods.minecraft.crafting.shapedBuilder()
@@ -505,7 +477,6 @@ mods.minecraft.crafting.shapedBuilder()
     .register()
 
 // Simple Crafter
-mods.jei.ingredient.hide(item('enderio:block_simple_crafter'))
 
 // Crafter
 mods.minecraft.crafting.shapedBuilder()

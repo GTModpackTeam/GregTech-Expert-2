@@ -42,7 +42,6 @@ itemsOf('opencomputers').each { stack ->
 ////////////////////////////////////////
 // Printed Circuit Board
 mods.minecraft.furnace.removeByOutput(item('opencomputers:material', 4))
-mods.jei.ingredient.hide(item('opencomputers:material', 4))
 
 // Ink Cartridge
 mods.minecraft.crafting.remove(resource('opencomputers:material52'))

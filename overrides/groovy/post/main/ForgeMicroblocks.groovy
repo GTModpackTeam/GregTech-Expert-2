@@ -3,7 +3,6 @@
 // ########################################
 // Stone Rod
 mods.minecraft.crafting.removeByOutput(item('microblockcbe:stone_rod'))
-mods.jei.ingredient.hide(item('microblockcbe:stone_rod'))
 mods.minecraft.ore_dict.remove('rodStone', item('microblockcbe:stone_rod'))
 
 // Stone Saw
