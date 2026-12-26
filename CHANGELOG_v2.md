@@ -1,4 +1,13 @@
-# v2.8.3
+# v2.8.3.1
+## Modpack information
+- Fixed a bug where recipes were not recognized on the server.
+
+## Update mods
+- GTMoreTools (1.5.0 -> 1.5.1)
+
+* * *
+
+# v2.8.3.0
 ## Move mods
 - Baubles-LTS (1.0.6.0) -> BubblesEX (1.6.5)
 - Bring Me The Rings! (0.4) -> BubblesEX (1.6.5)
