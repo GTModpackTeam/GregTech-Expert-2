@@ -1,6 +1,7 @@
 # v2.8.3.1
 ## Modpack information
 - Fixed a bug where recipes were not recognized on the server.
+- If you encounter a client-side recipe loading error in this version, please delete the `./cache/groovy/` folder and restart.
 
 ## Update mods
 - GTMoreTools (1.5.0 -> 1.5.1)
